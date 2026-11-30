@@ -738,12 +738,12 @@
           <span class="kicker">Codex / Claude Code Cheatsheet</span>
           <h1>Matt Pocock Skills</h1>
         </div>
-        <p class="subtitle">按项目工作场景查命令。先初始化一次，再按“想清楚、拆 spec/tickets、写代码（逐个 ticket 或整份 spec 并发）、调问题、改结构、做 review、写 PR、收工复盘”选 skill。v1.3 起 <code>$implement-spec</code>、<code>$pr</code>、<code>$retro</code> 转正进 engineering，术语表改名 <code>GLOSSARY.md</code>。v1.3.2 收进此前 main 上的这些修补（见下方各项）：<code>$implement</code> 先取 ticket 并复述标题，<code>$tdd</code> 的 seam 标注能抓什么 / 漏什么，<code>$grilling</code> 的问题改成「答 yes 即采纳推荐」。main@4ae2317：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派新的 implementer 子 agent；派子 agent 的 skill 统一要求<strong>新开上下文</strong>，不要 fork 当前会话；<code>$setup-matt-pocock-skills</code> 补齐可达仓库、legacy CONTEXT.md 与 tracker 模板。main@abeeaf9（含此前 main@5863806）：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action——那些是 CI 厂商把任务接上的接线，不是任务本身；Explore 会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；description 已加引号，用 <code>npx skills add</code> 不会再因为 YAML 把冒号当成嵌套映射而跳过这个 skill。</p>
+        <p class="subtitle">按项目工作场景查命令。先初始化一次，再按“想清楚、拆 spec/tickets、写代码（逐个 ticket 或整份 spec 并发）、调问题、改结构、做 review、写 PR、收工复盘”选 skill。v1.3 起 <code>$implement-spec</code>、<code>$pr</code>、<code>$retro</code> 转正进 engineering，术语表改名 <code>GLOSSARY.md</code>。v1.3.2 收进此前 main 上的这些修补（见下方各项）：<code>$implement</code> 先取 ticket 并复述标题，<code>$tdd</code> 的 seam 标注能抓什么 / 漏什么，<code>$grilling</code> 的问题改成「答 yes 即采纳推荐」。main@4ae2317：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派新的 implementer 子 agent；派子 agent 的 skill 统一要求<strong>新开上下文</strong>，不要 fork 当前会话；<code>$setup-matt-pocock-skills</code> 补齐可达仓库、legacy CONTEXT.md 与 tracker 模板。main@abeeaf9（含此前 main@5863806）：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action——那些是 CI 厂商把任务接上的接线，不是任务本身；Explore 会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；description 已加引号，用 <code>npx skills add</code> 不会再因为 YAML 把冒号当成嵌套映射而跳过这个 skill。main@255351f：<code>$chief-of-staff</code> 收成两件事——把工作委托给新开上下文的子 agent，并把学到的写进带日期与提交引用的 wiki；转述先讲结果和要你拍板的事，环境改进改成碰到摩擦后再提议；<code>$to-tickets</code> 的 Parent 改为可选，有父 issue 时先写标题再写编号；<code>$domain-modeling</code> 的术语定义里加粗并交代与其他术语的关系。</p>
         <div class="meta-row">
           <div class="version-strip" aria-label="version information">
             <span class="version-pill">upstream v1.3.2</span>
-            <span class="version-pill">main@abeeaf9</span>
-            <span class="version-pill">更新于 2026-11-23</span>
+            <span class="version-pill">main@255351f</span>
+            <span class="version-pill">更新于 2026-11-30</span>
           </div>
           <div class="top-actions">
             <button type="button" data-copy="$ask-matt 我现在要做的事是：">复制万能入口</button>
@@ -787,7 +787,7 @@
         <article class="step searchable" data-step="02" data-keywords="需求 澄清 计划 设计 面试 grill docs glossary adr">
           <div>
             <h3>先把需求问清楚</h3>
-            <p>新功能、重要改动、方案还模糊时用。会一边追问，一边把术语写进 <code>GLOSSARY.md</code>、把决定写成 ADR。</p>
+            <p>新功能、重要改动、方案还模糊时用。会一边追问，一边把术语写进 <code>GLOSSARY.md</code>、把决定写成 ADR。main@255351f 起，定义里提到另一个术语表词时要加粗，并用句子说明两者怎么关联（见 <code>$domain-modeling</code> 的术语格式）。</p>
           </div>
           <div class="cmd">
             <code>$grill-with-docs 我想做……</code>
@@ -795,10 +795,10 @@
           </div>
         </article>
 
-        <article class="step searchable" data-step="03" data-keywords="拆任务 issue ticket tickets prd spec vertical slices 任务 分解 blocking">
+        <article class="step searchable" data-step="03" data-keywords="拆任务 issue ticket tickets prd spec vertical slices 任务 分解 blocking parent 父 issue 可选 标题">
           <div>
             <h3>拆成 tickets</h3>
-            <p>把方案、spec 或讨论结果拆成 tracer-bullet tickets，并声明 blocking edges。这些边决定之后能并发跑哪些 ticket。</p>
+            <p>把方案、spec 或讨论结果拆成 tracer-bullet tickets，并声明 blocking edges。这些边决定之后能并发跑哪些 ticket。main@255351f：Parent 小节改为可选——独立 spec 或对话拆出来、没有父 issue 时可以整节省略；有父 issue 时先写它的标题再写编号，例如 <code>Spec title #1</code>，不用点进去才知道属于哪张。</p>
           </div>
           <div class="cmd">
             <code>$to-tickets 把上面的方案拆成 tickets</code>
@@ -1167,7 +1167,7 @@
     <section>
       <div class="section-head">
         <h2>完整索引</h2>
-        <p>基于 upstream v1.3.2（含 main@abeeaf9）整理的 39 个 skills（engineering 20 + productivity 7 + in-progress 8 + misc 4）。main@abeeaf9 相对上一校对点 main@4ae2317（release 仍为 v1.3.2，中间经过 main@5863806）：<code>$software-factory</code> 的 Task 旧版只写避免叫 job / workflow / action，新版说明那些是 CI 厂商工作流里把任务接上的接线，不是任务本身；Explore 旧版只分类（easy call / needs a human / not a bug），新版还会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；旧版用 <code>npx skills add</code> 会因 description 里未加引号的冒号被严格 YAML 解析器当成嵌套映射而跳过该 skill，新版已加引号可以装上。完整索引补上此前漏掉的 <code>$software-factory</code> 行。无新增 skill。main@4ae2317 相对上一校对点 main@5beb35b（release 仍为 v1.3.2）：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派全新 implementer；多个派子 agent 的 skill（code-review / research / wayfinder / grilling / improve-codebase-architecture / DESIGN-IT-TWICE / chief-of-staff）统一写明<strong>新开上下文、不 fork</strong>；<code>$setup-matt-pocock-skills</code> 补可达仓库、legacy CONTEXT.md 改名提示，以及 GitHub/GitLab tracker 模板（原生 blocking、关单评论、自有仓库、glab 链接查询等）。main@5beb35b 相对 main@49dd158：chief-of-staff 引入带日期与提交引用的 wiki。更早的 v1.3 / v1.2 变化见各条目。Claude Code 插件仍是 27 个 promoted skills；in-progress 与 misc 仍需单独安装（<code>npx skills@latest add mattpocock/skills --skill=&lt;name&gt;</code>）。日常优先用上面的主流程。</p>
+        <p>基于 upstream v1.3.2（含 main@255351f）整理的 39 个 skills（engineering 20 + productivity 7 + in-progress 8 + misc 4）。main@255351f 相对上一校对点 main@abeeaf9（release 仍为 v1.3.2）：<code>$chief-of-staff</code> 收成 delegate + remember——实际工作交给新开上下文的子 agent，自己留下会话问用户、把学到的写进带日期与提交引用的 wiki；转述先讲结果和要你拍板的事，不再固定行数；环境改进改成任务碰到摩擦后再向你提议，而不是每条消息的第一步；定时改为「明显会反复出现时再提议」。<code>$to-tickets</code> 的 Parent 改为可选，有父 issue 时先写标题再写编号。<code>$domain-modeling</code> 的术语定义提到其他术语时要加粗，并用句子说明关系。main@abeeaf9 相对 main@4ae2317（中间经过 main@5863806）：<code>$software-factory</code> 的 Task 旧版只写避免叫 job / workflow / action，新版说明那些是 CI 厂商工作流里把任务接上的接线，不是任务本身；Explore 旧版只分类（easy call / needs a human / not a bug），新版还会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；旧版用 <code>npx skills add</code> 会因 description 里未加引号的冒号被严格 YAML 解析器当成嵌套映射而跳过该 skill，新版已加引号可以装上。完整索引补上此前漏掉的 <code>$software-factory</code> 行。无新增 skill。main@4ae2317 相对上一校对点 main@5beb35b（release 仍为 v1.3.2）：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派全新 implementer；多个派子 agent 的 skill（code-review / research / wayfinder / grilling / improve-codebase-architecture / DESIGN-IT-TWICE / chief-of-staff）统一写明<strong>新开上下文、不 fork</strong>；<code>$setup-matt-pocock-skills</code> 补可达仓库、legacy CONTEXT.md 改名提示，以及 GitHub/GitLab tracker 模板（原生 blocking、关单评论、自有仓库、glab 链接查询等）。main@5beb35b 相对 main@49dd158：chief-of-staff 引入带日期与提交引用的 wiki。更早的 v1.3 / v1.2 变化见各条目。Claude Code 插件仍是 27 个 promoted skills；in-progress 与 misc 仍需单独安装（<code>npx skills@latest add mattpocock/skills --skill=&lt;name&gt;</code>）。日常优先用上面的主流程。</p>
       </div>
       <div class="table-wrap" tabindex="0" aria-label="完整 Skills 索引，可横向滚动">
       <table class="reference-table">
@@ -1234,9 +1234,9 @@
             <td>设计模块接口、边界、可测试性。含 design-it-twice。</td>
             <td>帮我设计这个模块的接口和边界。</td>
           </tr>
-          <tr class="searchable" data-keywords="domain modeling glossary ubiquitous language adr 术语">
+          <tr class="searchable" data-keywords="domain modeling glossary ubiquitous language adr 术语 加粗 关系 定义">
             <td>$domain-modeling</td>
-            <td>讨论代码库术语、直接写或改 <code>GLOSSARY.md</code>、记录或修改 ADR 时触发。吸收了原 $ubiquitous-language。</td>
+            <td>讨论代码库术语、直接写或改 <code>GLOSSARY.md</code>、记录或修改 ADR 时触发。吸收了原 $ubiquitous-language。main@255351f：定义里提到另一个术语表词时写成加粗（如 <code>**Order**</code>），并用周围的句子说明两者怎么关联，而不是只并排列出孤立定义。</td>
             <td>帮我梳理这个领域概念并更新文档。</td>
           </tr>
           <tr class="searchable" data-keywords="prototype throwaway UI state model 原型 html primary source">
@@ -1249,9 +1249,9 @@
             <td>把已有讨论整理成 spec，并发布到配置好的 issue tracker。</td>
             <td>把上面的讨论整理成 spec。</td>
           </tr>
-          <tr class="searchable" data-keywords="to tickets to-issues 拆任务 issue ticket tickets vertical slice blocking edges">
+          <tr class="searchable" data-keywords="to tickets to-issues 拆任务 issue ticket tickets vertical slice blocking edges parent 父 issue 可选 标题">
             <td>$to-tickets</td>
-            <td>把 plan、spec 或 conversation 拆成 tracer-bullet tickets 和 blocking edges。main@49dd158 起：来源是已有 issue 时，每张 ticket 作为它的 sub-issue 发布；用原生 blocking 关系时，ticket 模板里省略 <code>Blocked by</code> 小节。</td>
+            <td>把 plan、spec 或 conversation 拆成 tracer-bullet tickets 和 blocking edges。main@49dd158 起：来源是已有 issue 时，每张 ticket 作为它的 sub-issue 发布；用原生 blocking 关系时，ticket 模板里省略 <code>Blocked by</code> 小节。main@255351f：Parent 小节改为可选（独立 spec 或对话、没有父 issue 时整节可省略）；有父 issue 时写成「标题 + 编号」，例如 <code>Spec title #1</code>，不用点进 tracker 才知道它属于哪张。</td>
             <td>把这个 spec 拆成可实现的 tickets。</td>
           </tr>
           <tr class="searchable" data-keywords="to questionnaire 问卷 async recipient stakeholder facts decisions">
@@ -1334,9 +1334,9 @@
             <td>上下文需要搬走时用：新 harness、新目录、同事、或中途分叉。同一会话内优先 /compact。文件存到系统临时目录（<code>$TMPDIR</code>，否则 <code>/tmp</code>；Windows 为 <code>%TEMP%</code>），不放当前 workspace（main@49dd158 起写明解析顺序）。</td>
             <td>下一轮要继续……请写 handoff。</td>
           </tr>
-          <tr class="searchable" data-keywords="chief of staff 幕僚长 长期目标 subagent 子 agent 定时 strategic in-progress wiki index ingest lint 日期 提交">
+          <tr class="searchable" data-keywords="chief of staff 幕僚长 长期目标 subagent 子 agent 定时 strategic in-progress wiki index ingest lint 日期 提交 delegate remember 委托 摩擦 转述">
             <td>$chief-of-staff</td>
-            <td>in-progress（main@49dd158 新增，实验性，user-invoked）。在一个长会话里围绕长期目标统筹子 agent 与定时任务：所有实际工作交给后台子 agent（各自<strong>新开上下文</strong>），自己保护上下文，只靠 context pointer 稀疏沟通；每次都先想「怎么改环境让下一个任务更顺」（受限 API、强制正确性的 lint、<code>CODING_STANDARDS.md</code>、日志 / 测试库 / 浏览器等数据源，以及不绕路 workaround 的规则）。main@5beb35b：记忆放进一份跨会话的 wiki。main@4ae2317：先找用户或其他 agent 已有的<strong>共享 wiki</strong>并按它的约定写入；没有才和用户约定位置。新增 Procedures：约 1/5 的子 agent 会话（含 implement-spec 派发的）跑 <code>$retro</code>（自己决定哪些候选值得追）；大块工作走 <code>$to-spec</code> → <code>$to-tickets</code> → 发布 → <code>$implement-spec</code>。<code>index.md</code> 按类列出每页的链接和一行摘要，其余一页一事；来源只引用、不抄进来。用 ingest / query / lint 维护；主张带日期与提交引用，变化时追加新条目并标旧文被取代。</td>
+            <td>in-progress（main@49dd158 新增，实验性，user-invoked）。main@255351f 起收成两件事：<strong>委托</strong>工作给新开上下文的后台子 agent，并<strong>记住</strong>它们教会你的事，写进下一轮能读的 wiki。子 agent 做实际工作；问用户、做访谈和 check-in 留在主会话。简报用 context pointer（wiki 页、研究笔记、提交、issue、文件）指向材料，并写明目标、已排除项和范围；转述先讲结果和要你拍板的事，只有会改变你下一步的细节才展开，不再固定 2–4 行。明显会反复出现的任务，再向你提议做成定时（harness 允许时）。环境改进不再是每条消息的第一步：任务碰到摩擦（绕路、重试、卡住）并转述结果之后，再问「怎样会更顺」，若答案是改环境，先向你提议，你同意后再派出去——包括收紧 API / lint / 编码规范、补日志或测试库等数据源，以及修掉被绕开的约定而不是留下 workaround。wiki 约定仍在：先找已有的<strong>共享 wiki</strong>并按其约定写入，没有才和用户约定位置；<code>index.md</code> 按类列出每页链接和一行摘要，其余一页一事；ingest / query / lint 维护（query 在决策和给子 agent 写简报之前都要做；lint 改为偶尔委托一次检查）。主张带日期与提交引用，变化时追加新条目并标旧文被取代，旧文保持原样。Procedures 仍在：约 1/5 的子 agent 会话（含 implement-spec 派发的）跑 <code>$retro</code>（自己决定哪些候选值得追）；大块工作走 <code>$to-spec</code> → <code>$to-tickets</code> → 发布 → <code>$implement-spec</code>。更早：main@5beb35b 引入带日期与提交引用的 wiki；main@4ae2317 起共享 wiki 优先并挂上这些 procedures。</td>
             <td>用 chief of staff 方式推进这个长期目标：……</td>
           </tr>
           <tr class="searchable" data-keywords="software factory 软件工厂 glossary task run runner orchestrator ticket tracker git host observability in-progress 术语表 explore job workflow action CI 复现 implementer push yaml 安装">
@@ -1387,7 +1387,7 @@
     </section>
 
     <footer class="page-footer">
-      <p>非官方中文速查，依据 <a href="https://github.com/mattpocock/skills/releases/tag/v1.3.2" target="_blank" rel="noreferrer">mattpocock/skills v1.3.2</a> 整理，并于 2026-11-23 校对（v1.3.2 含 <a href="https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823" target="_blank" rel="noreferrer">main@abeeaf9</a>：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action（那些是 CI 接线）；Explore 对照代码库核验并尽可能复现 ticket 主张，把发现留给 implementer，从不 push；description 已加引号，<code>npx skills add</code> 可正常安装。更早的 main@4ae2317：新增 <code>$software-factory</code>；<code>$chief-of-staff</code> 共享 wiki 优先并挂 retro / implement-spec procedures；<code>$implement-spec</code> 每票新 implementer；派子 agent 统一新开上下文；<code>$setup-matt-pocock-skills</code> 可达仓库与 tracker 模板修补。更早的 main@5beb35b / v1.3 变化见上）；Codex 的通用 Skill 调用机制以 <a href="https://learn.chatgpt.com/docs/build-skills" target="_blank" rel="noreferrer">OpenAI 文档</a> 为准。内容为静态快照，更新时会在源项目校对后手动同步。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
+      <p>非官方中文速查，依据 <a href="https://github.com/mattpocock/skills/releases/tag/v1.3.2" target="_blank" rel="noreferrer">mattpocock/skills v1.3.2</a> 整理，并于 2026-11-30 校对（v1.3.2 含 <a href="https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777" target="_blank" rel="noreferrer">main@255351f</a>：<code>$chief-of-staff</code> 收成委托 + 记住，转述先讲结果，环境改进改到摩擦之后再提议；<code>$to-tickets</code> Parent 可选且先写标题；<code>$domain-modeling</code> 定义里加粗关联术语。此前 <a href="https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823" target="_blank" rel="noreferrer">main@abeeaf9</a>：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action（那些是 CI 接线）；Explore 对照代码库核验并尽可能复现 ticket 主张，把发现留给 implementer，从不 push；description 已加引号，<code>npx skills add</code> 可正常安装。更早的 main@4ae2317：新增 <code>$software-factory</code>；<code>$chief-of-staff</code> 共享 wiki 优先并挂 retro / implement-spec procedures；<code>$implement-spec</code> 每票新 implementer；派子 agent 统一新开上下文；<code>$setup-matt-pocock-skills</code> 可达仓库与 tracker 模板修补。更早的 main@5beb35b / v1.3 变化见上）；Codex 的通用 Skill 调用机制以 <a href="https://learn.chatgpt.com/docs/build-skills" target="_blank" rel="noreferrer">OpenAI 文档</a> 为准。内容为静态快照，更新时会在源项目校对后手动同步。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
       <span class="footer-mark">TOOLS / CHEATSHEETS</span>
     </footer>
   </main>

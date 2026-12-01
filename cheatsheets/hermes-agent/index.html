@@ -739,12 +739,12 @@
           <span class="kicker">Hermes Agent Cheatsheet</span>
           <h1>Hermes Agent</h1>
         </div>
-        <p class="subtitle">Nous Research 的自改进 agent。先装好、先聊通，再叠 gateway、Bot Mode、skills、cron。当前钉在 v0.23.3（patch；0.23.2 与 0.23.3 的完整 curated notes 仍留给 v0.24.0）。v0.23.0「The Hearth Release」仍是带完整说明的小版本，并收编、补全 0.22.1–0.22.7：gateway 自带 Webapp（默认关），本机一个 gateway 拥有全部会话，多机 Desktop，终端内联图片与 <code>/rewind</code>；插件可批量/自动更新（目录 1,050+、Verified），付费 MCP 标价，<code>hermes curator lock</code>。0.23.1 操作者先记住：11 月 9 日起线上 <code>plugin-catalog.json</code> 超过旧 2 MiB 上限，装插件会静默回退到发行自带目录；本版把上限提到 16 MiB。升级前先看「从 0.22 升到 0.23」：旧 <code>browser_*</code> 只剩 <code>browser_exec</code>；Desktop 需 macOS 13+ / 64 位 Windows（Electron 44）；<code>hermes mcp serve</code> 改成 <code>hermes mcp-serve</code>。</p>
+        <p class="subtitle">Nous Research 的自改进 agent。先装好、先聊通，再叠 gateway、Bot Mode、skills、cron。当前钉在 v0.23.5（patch；经 v0.23.4；0.23.1–0.23.5 的完整 curated notes 仍留给 v0.24.0）。0.23.4：可用 <code>hermes gateway migrate --backends --apply</code> 把旧 serve/dashboard 后端迁到 gateway 的 Webapp，终端用 <code>hermes plugins config</code> 改插件设置，<code>hermes dashboard password</code> 不必再走 TTY 提示。0.23.5：CLI / TUI 支持 OSC 7577 程序恢复；空闲的 gateway 会话在各条路由上后台压缩；<code>read_file</code> 负偏移从文件尾读、也可列目录。v0.23.0「The Hearth Release」仍是带完整说明的小版本，并收编、补全 0.22.1–0.22.7：gateway 自带 Webapp（默认关），本机一个 gateway 拥有全部会话，多机 Desktop，终端内联图片与 <code>/rewind</code>；插件可批量/自动更新（目录 1,050+、Verified），付费 MCP 标价，<code>hermes curator lock</code>。0.23.1 操作者先记住：11 月 9 日起线上 <code>plugin-catalog.json</code> 超过旧 2 MiB 上限，装插件会静默回退到发行自带目录；本版把上限提到 16 MiB。升级前先看「从 0.22 升到 0.23」：旧 <code>browser_*</code> 只剩 <code>browser_exec</code>；Desktop 需 macOS 13+ / 64 位 Windows（Electron 44）；<code>hermes mcp serve</code> 改成 <code>hermes mcp-serve</code>。</p>
         <div class="meta-row">
           <div class="version-strip" aria-label="version information">
-            <span class="version-pill">v0.23.3</span>
-            <span class="version-pill">tag v0.23.3</span>
-            <span class="version-pill">更新于 2026-11-20</span>
+            <span class="version-pill">v0.23.5</span>
+            <span class="version-pill">tag v0.23.5</span>
+            <span class="version-pill">更新于 2026-11-30</span>
           </div>
           <div class="top-actions">
             <button type="button" data-copy="hermes setup --portal">复制最快安装路径</button>
@@ -763,7 +763,7 @@
     <div class="toolbar">
       <label class="search-wrap">
         <span>⌕</span>
-        <input id="search" type="search" placeholder="搜索：安装、升级须知、Hearth、0.23.1、plugin-catalog、2 MiB、16 MiB、webapp、rewind、browser_exec、mcp-serve、model、本地模型、Connectors、gateway、state.db、auto_prune、recover、Desktop、多机、pm、stream-json、auto_load、MCP、标价、peer、plugins、Verified、memory、cron、doctor、SOUL、reasoning、频道、子代理、/delegation、curator lock、microsoft-office、WhatsApp、/loop、登录、用量窗口、import-agent、OpenClaw、侧栏、migrate、/model reset、cron cancel、Lead、Kanban、Daybreak、thread_followup_silence、Pele">
+        <input id="search" type="search" placeholder="搜索：安装、升级须知、Hearth、0.23.1、plugin-catalog、2 MiB、16 MiB、webapp、rewind、browser_exec、mcp-serve、model、本地模型、Connectors、gateway、state.db、auto_prune、recover、Desktop、多机、pm、stream-json、auto_load、MCP、标价、peer、plugins、Verified、memory、cron、doctor、SOUL、reasoning、频道、子代理、/delegation、curator lock、microsoft-office、WhatsApp、/loop、登录、用量窗口、import-agent、OpenClaw、侧栏、migrate、/model reset、cron cancel、Lead、Kanban、Daybreak、thread_followup_silence、Pele、0.23.4、0.23.5、migrate --backends、plugins config、dashboard password、OSC 7577、read_file、search_files、Gemini 4 Hydrogen、Solstice、index_desc_limit">
       </label>
       <span class="hint">复制按钮会复制可直接贴进终端或 Hermes 会话的命令</span>
     </div>
@@ -823,13 +823,13 @@
     <section>
       <div class="section-head">
         <h2>按场景查</h2>
-        <p>先找当前要做的事，再复制对应命令。v0.23.0「The Hearth Release」是带完整说明的小版本，收编并补全 0.22.1–0.22.7；v0.23.1–v0.23.3 都是说明延后的 patch，完整 curated notes 留给 v0.24.0；v0.22.0「Threshold」仍是上一大版本（收编 0.21.1–0.21.7）。下面把 0.22.7→0.23.1 操作者会摸到的变化折进各张卡片，并保留仍准确的 0.22 / 0.23.0 线卡片；不逐条抄发布说明，也不臆造留给 v0.24.0 的清单。</p>
+        <p>先找当前要做的事，再复制对应命令。v0.23.0「The Hearth Release」是带完整说明的小版本，收编并补全 0.22.1–0.22.7；v0.23.1–v0.23.5 都是说明延后的 patch，完整 curated notes 留给 v0.24.0；v0.22.0「Threshold」仍是上一大版本（收编 0.21.1–0.21.7）。下面把 0.22.7→0.23.5 操作者会摸到的变化折进各张卡片，并保留仍准确的 0.22 / 0.23.0 线卡片；不逐条抄发布说明，也不臆造留给 v0.24.0 的清单。</p>
       </div>
       <div class="cards">
         <article class="card strong accent-green searchable" data-keywords="linux macos wsl termux install.sh 安装 update channel 频道">
           <div>
             <h3>在 Linux / macOS / WSL 安装</h3>
-            <p>官方一键脚本。装完 <code>source ~/.bashrc</code> 或对应 shell rc。0.22 起 musl Linux（Alpine、Void）也能装，托管安装的运行时是 Python 3.14（由 <code>hermes pm</code> 自动装）。已有安装用 <code>hermes update</code>，默认跟最新稳定版。Docker / Cloud 镜像跟 <code>nousresearch/hermes-agent:stable</code>（tag 形如 <code>v0.23.3</code>）；0.22 起基础镜像钉在 Debian 13 并带完整 Chromium，<code>stable</code> / <code>latest</code> 只在正式发布时移动。</p>
+            <p>官方一键脚本。装完 <code>source ~/.bashrc</code> 或对应 shell rc。0.22 起 musl Linux（Alpine、Void）也能装，托管安装的运行时是 Python 3.14（由 <code>hermes pm</code> 自动装）。已有安装用 <code>hermes update</code>，默认跟最新稳定版。Docker / Cloud 镜像跟 <code>nousresearch/hermes-agent:stable</code>（tag 形如 <code>v0.23.5</code>）；0.22 起基础镜像钉在 Debian 13 并带完整 Chromium，<code>stable</code> / <code>latest</code> 只在正式发布时移动。</p>
             <div class="tag-row"><span class="tag">install</span><span class="tag">unix</span></div>
           </div>
           <div class="cmd">
@@ -841,7 +841,7 @@
         <article class="card strong accent-blue searchable" data-keywords="model 换模型 provider oauth api key auth reasoning effort openrouter pkce">
           <div>
             <h3>换模型或加 provider</h3>
-            <p>终端跑 <code>hermes model</code> / <code>hermes auth</code> 才能加 provider。保存模型后会跟一步 reasoning effort。OpenRouter：<code>hermes auth add openrouter --type oauth</code>。会话里 <code>/model</code> 只切已配置模型。0.22：picker 可给常用模型加星，直接显示订阅余量（如「17% left · resets 3:00 PM」）和限流何时解除；provider 抽风（503 / 529 / 超时）时会按 <code>agent.auto_recovery_cycles</code>（默认 5）可见地等待重试。0.22.5：按用量窗口计费的方案会显示计划仪表和限额卡片，撞限后可以切模型恢复。0.22.6：会话里 <code>/model reset</code> 清掉本会话的模型钉，回到 <code>config.yaml</code> 默认，不丢历史。0.22.7 / 0.23：Daybreak（默认关，<code>agent.daybreak</code>）只对账号 Codex 目录批准的 ChatGPT 订阅模型打开 Trusted Access。0.23：未选模型时静默默认改为 GLM-5.3；目录再进 GPT-6.1 Terra、DeepSeek V4.1 Flash 1017、Solstice 上的 Gemini 4 Argon 等；GitHub Copilot 迁到 Labs 插件 <code>github-copilot</code>（用过的 profile 会自动装）。</p>
+            <p>终端跑 <code>hermes model</code> / <code>hermes auth</code> 才能加 provider。保存模型后会跟一步 reasoning effort。OpenRouter：<code>hermes auth add openrouter --type oauth</code>。会话里 <code>/model</code> 只切已配置模型。0.22：picker 可给常用模型加星，直接显示订阅余量（如「17% left · resets 3:00 PM」）和限流何时解除；provider 抽风（503 / 529 / 超时）时会按 <code>agent.auto_recovery_cycles</code>（默认 5）可见地等待重试。0.22.5：按用量窗口计费的方案会显示计划仪表和限额卡片，撞限后可以切模型恢复。0.22.6：会话里 <code>/model reset</code> 清掉本会话的模型钉，回到 <code>config.yaml</code> 默认，不丢历史。0.22.7 / 0.23：Daybreak（默认关，<code>agent.daybreak</code>）只对账号 Codex 目录批准的 ChatGPT 订阅模型打开 Trusted Access。0.23：未选模型时静默默认改为 GLM-5.3；目录再进 GPT-6.1 Terra、DeepSeek V4.1 Flash 1017、Solstice 上的 Gemini 4 Argon 等；GitHub Copilot 迁到 Labs 插件 <code>github-copilot</code>（用过的 profile 会自动装）。0.23.4：Nous Portal、OpenRouter 与 Vertex 上提供 Gemini 4 Hydrogen / Neon / Carbon。0.23.5：Solstice provider 改走无状态 Interactions API。</p>
             <div class="tag-row"><span class="tag">model</span><span class="tag">reasoning</span></div>
           </div>
           <div class="cmd">
@@ -913,7 +913,7 @@
         <article class="card accent-blue searchable" data-keywords="bot mode peer 多 agent 群聊 desktop 机器人 multiplex profile bot screen 接管 migrate Lead 房间 purpose notes Web Access">
           <div>
             <h3>Bot Mode / 让 bot 互聊</h3>
-            <p>Desktop 内置 Bot Mode。0.22 起一台机器一个 gateway 服务所有 profile：<code>hermes update</code> 会把旧的每 profile gateway 自动合并（无冲突时），也可手动 <code>hermes gateway migrate --multiplex</code>；只停一个 profile 用 <code>hermes -p X gateway stop</code>；webhook 平台按 <code>/p/&lt;profile&gt;/</code> 分路径。<strong>Bot Screen</strong>：Linux gateway 上的 bot 可以有自己的桌面，Desktop 实时串流，碰到登录、2FA 或验证码时你接管、做完再交还（默认关闭，需要主机装包）。临时豁免仍是 <code>gateway.standalone: true</code>。跨机 bot DM 用 <code>hermes peer</code>。0.22.5–0.22.7：群聊显示谁在干活；可改名/解散/@/粘贴；Lead 或自动路由；房间 purpose 与共享笔记；cron 可发进群聊。0.23：CLI / TUI / Desktop / bot / cron 都挂同一 gateway，会话只有一个写者；Desktop 可同时连本机与 SSH / URL gateway，终端标签跟宿主走，群聊可混不同机器上的 bot；Webapp（默认关）用 <code>hermes webapp</code> 或 Web Access 打开同一工作区，Docker / Nix 也带上。</p>
+            <p>Desktop 内置 Bot Mode。0.22 起一台机器一个 gateway 服务所有 profile：<code>hermes update</code> 会把旧的每 profile gateway 自动合并（无冲突时），也可手动 <code>hermes gateway migrate --multiplex</code>。0.23.4：要把旧的 serve/dashboard 后端迁到这个 gateway 的 Webapp，先用 <code>hermes gateway migrate --backends</code> 查看归属，再 <code>--backends --apply</code> 执行（Dashboard System 页也有卡片）。只停一个 profile 用 <code>hermes -p X gateway stop</code>；webhook 平台按 <code>/p/&lt;profile&gt;/</code> 分路径。<strong>Bot Screen</strong>：Linux gateway 上的 bot 可以有自己的桌面，Desktop 实时串流，碰到登录、2FA 或验证码时你接管、做完再交还（默认关闭，需要主机装包）。临时豁免仍是 <code>gateway.standalone: true</code>。跨机 bot DM 用 <code>hermes peer</code>。0.22.5–0.22.7：群聊显示谁在干活；可改名/解散/@/粘贴；Lead 或自动路由；房间 purpose 与共享笔记；cron 可发进群聊。0.23：CLI / TUI / Desktop / bot / cron 都挂同一 gateway，会话只有一个写者；Desktop 可同时连本机与 SSH / URL gateway，终端标签跟宿主走，群聊可混不同机器上的 bot；Webapp（默认关）用 <code>hermes webapp</code> 或 Web Access 打开同一工作区，Docker / Nix 也带上。</p>
             <div class="tag-row"><span class="tag">bot-mode</span><span class="tag">standalone</span></div>
           </div>
           <div class="cmd">
@@ -925,7 +925,7 @@
         <article class="card accent-amber searchable" data-keywords="skills browse install hub 技能 plugins 插件 catalog mcp oauth issuer reauth plugins update 空依赖 bwrap import-agent post_compaction openclaw 层级 一键 slash 选项 mcp serve plugin-catalog 2 MiB 16 MiB 0.23.1">
           <div>
             <h3>装 skill / plugin / MCP</h3>
-            <p>已安装 skill 会变成 <code>/skill-name</code>。要用同一批 skill 开每个新会话：在 <code>config.yaml</code> 设 <code>skills.auto_load</code>。插件走 <code>hermes plugins</code>。0.23：目录约 1,050+ 条（自约 600 起涨），新增 Verified 层（厂商自建）；<code>hermes plugins update</code> 无名字时一次更新全部，可选自动更新 <code>plugins.auto_apply</code>（默认关；会话里 <code>/plugins update</code>、<code>/plugins auto-update</code>）；会破坏环境的更新会扣住不应用。内置 skill 58→44，Word / PowerPoint / Excel 合并为 <code>microsoft-office</code>（旧副本仍在磁盘直到你删）；手改过的 skill 用 <code>hermes curator lock &lt;name&gt;</code> 锁住，YOLO 下 agent 也不能改。Camofox、<code>mcp-serve</code>、<code>agent-importers</code>、Singularity 等从核心挪进官方插件（用过的会自动装）；让 Hermes 当 MCP server 现拼写为 <code>hermes mcp-serve</code>（旧 <code>hermes mcp serve</code> 只提示新拼写，不会替你改客户端）。新官方插件含 Meshy、ElevenLabs Music / SFX、X Chat、REA、bubblewrap、advanced-delegation 等。付费 MCP 工具可声明单价与每会话消费上限，审批会显示价格与累计，超限先问（含 YOLO）。MCP 同时连接数用 <code>mcp.discovery_concurrency</code>（默认 4）；OAuth 过期 <code>hermes mcp login &lt;server&gt;</code>，无头加 <code>--flow device</code>。<code>requires_hermes</code> 在装/更新时强制检查。0.23.1：客户端接受的线上 <code>plugin-catalog.json</code> 上限从 2 MiB 提到 16 MiB；超限时每次安装都会静默回退到发行自带目录（装不到更新后的插件、钉在发行 pin、也漏掉更新的 <code>removed</code>）。停留在 v0.23.0 或更旧的安装会继续回退，直到更新。</p>
+            <p>已安装 skill 会变成 <code>/skill-name</code>。要用同一批 skill 开每个新会话：在 <code>config.yaml</code> 设 <code>skills.auto_load</code>。插件走 <code>hermes plugins</code>。0.23：目录约 1,050+ 条（自约 600 起涨），新增 Verified 层（厂商自建）；<code>hermes plugins update</code> 无名字时一次更新全部，可选自动更新 <code>plugins.auto_apply</code>（默认关；会话里 <code>/plugins update</code>、<code>/plugins auto-update</code>）；会破坏环境的更新会扣住不应用。内置 skill 58→44，Word / PowerPoint / Excel 合并为 <code>microsoft-office</code>（旧副本仍在磁盘直到你删）；手改过的 skill 用 <code>hermes curator lock &lt;name&gt;</code> 锁住，YOLO 下 agent 也不能改。Camofox、<code>mcp-serve</code>、<code>agent-importers</code>、Singularity 等从核心挪进官方插件（用过的会自动装）；让 Hermes 当 MCP server 现拼写为 <code>hermes mcp-serve</code>（旧 <code>hermes mcp serve</code> 只提示新拼写，不会替你改客户端）。新官方插件含 Meshy、ElevenLabs Music / SFX、X Chat、REA、bubblewrap、advanced-delegation 等。付费 MCP 工具可声明单价与每会话消费上限，审批会显示价格与累计，超限先问（含 YOLO）。MCP 同时连接数用 <code>mcp.discovery_concurrency</code>（默认 4）；OAuth 过期 <code>hermes mcp login &lt;server&gt;</code>，无头加 <code>--flow device</code>。<code>requires_hermes</code> 在装/更新时强制检查。0.23.1：客户端接受的线上 <code>plugin-catalog.json</code> 上限从 2 MiB 提到 16 MiB；超限时每次安装都会静默回退到发行自带目录（装不到更新后的插件、钉在发行 pin、也漏掉更新的 <code>removed</code>）。停留在 v0.23.0 或更旧的安装会继续回退，直到更新。0.23.4：终端用 <code>hermes plugins config</code> 编辑某个插件的设置；技能索引摘要长度可配 <code>skills.index_desc_limit</code>。0.23.5：本地 gateway 启动前（Desktop、Docker 与 CLI）会跑一轮有边界的默认插件预检；插件 OAuth 条目可钉住 redirect URI。</p>
             <div class="tag-row"><span class="tag">auto_load</span><span class="tag">mcp</span></div>
           </div>
           <div class="cmd">
@@ -937,7 +937,7 @@
         <article class="card accent-red searchable" data-keywords="continue resume session 继续 会话 pin -z reasoning thinking bedrock 回放">
           <div>
             <h3>接着上次聊</h3>
-            <p><code>-c</code> 恢复最近会话；按标题/ID 用 <code>--resume</code>。重要会话可 <code>hermes sessions pin</code>（开了自动清理时，置顶的不会被删）。脚本续跑：<code>hermes -z --resume …</code>。0.22：之前的推理默认在所有能读它的 provider 上回放，跨恢复、分支和压缩都保留，长任务不丢思路。Desktop 还能导入别的编程 agent 的记录接着做；0.22.4 起 <code>hermes import-agent</code> 也支持 Cursor。0.22.5：同一命令加上 OpenClaw 迁移；聊天的工作目录没了会给出明确提示。0.22.6 / 0.23：<code>hermes migrate</code>（及 setup）还可迁 Grok Bot / OpenBot；也可检测本机其他 agent 后导入。0.23：改过 <code>SOUL.md</code> / skills / 上下文文件后，不必 <code>/new</code>——<code>hermes sessions refresh-prompts</code> 让继续中的会话下一回合重建 system prompt（保留历史，付一次缓存 miss）；经典 CLI / TUI 用 <code>/rewind</code> 回退改发或 fork。</p>
+            <p><code>-c</code> 恢复最近会话；按标题/ID 用 <code>--resume</code>。重要会话可 <code>hermes sessions pin</code>（开了自动清理时，置顶的不会被删）。脚本续跑：<code>hermes -z --resume …</code>。0.22：之前的推理默认在所有能读它的 provider 上回放，跨恢复、分支和压缩都保留，长任务不丢思路。Desktop 还能导入别的编程 agent 的记录接着做；0.22.4 起 <code>hermes import-agent</code> 也支持 Cursor。0.22.5：同一命令加上 OpenClaw 迁移；聊天的工作目录没了会给出明确提示。0.22.6 / 0.23：<code>hermes migrate</code>（及 setup）还可迁 Grok Bot / OpenBot；也可检测本机其他 agent 后导入。0.23：改过 <code>SOUL.md</code> / skills / 上下文文件后，不必 <code>/new</code>——<code>hermes sessions refresh-prompts</code> 让继续中的会话下一回合重建 system prompt（保留历史，付一次缓存 miss）；经典 CLI / TUI 用 <code>/rewind</code> 回退改发或 fork。0.23.5：CLI 与 TUI 支持 OSC 7577 程序恢复协议；空闲的 gateway 会话会在各条路由上后台压缩，接着聊时不必等前台再压。</p>
             <div class="tag-row"><span class="tag">session</span><span class="tag">pin</span></div>
           </div>
           <div class="cmd">
@@ -961,7 +961,7 @@
         <article class="card accent-blue searchable" data-keywords="docker ssh sandbox 沙箱 安全 terminal backend vercel daytona modal singularity">
           <div>
             <h3>把终端关进沙箱</h3>
-            <p>默认 <code>local</code>。另有 Docker / SSH / Singularity / Modal / Daytona / Vercel Sandbox。Docker 可再配 <code>hermes egress</code> 注入凭据。0.22：用 Docker / SSH / Singularity 后端时，bot 的屏幕、computer use 和浏览器都跑在沙箱里，不碰宿主；新默认镜像 <code>hermes-sandbox:desktop</code>（已有沙箱保留）。前台命令超过 600 秒会自动转成后台任务。state.db 不要放在跨 VM 共享盘上开 WAL。0.22.4：插件目录另有 Linux 上的 bubblewrap（bwrap）终端后端，以及 Singularity/Apptainer。0.22.5 / 0.23：Singularity 后端从核心挪进插件。0.23：旧内置浏览器工具已删，自动化只走 <code>browser_exec</code>（用过 Camofox 的会自动装 <code>camofox</code> 插件）；自己的 prompt / skill / toolset 若仍写 <code>browser_navigate</code> 等，改成 <code>browser_exec</code>。</p>
+            <p>默认 <code>local</code>。另有 Docker / SSH / Singularity / Modal / Daytona / Vercel Sandbox。Docker 可再配 <code>hermes egress</code> 注入凭据。0.22：用 Docker / SSH / Singularity 后端时，bot 的屏幕、computer use 和浏览器都跑在沙箱里，不碰宿主；新默认镜像 <code>hermes-sandbox:desktop</code>（已有沙箱保留）。前台命令超过 600 秒会自动转成后台任务。state.db 不要放在跨 VM 共享盘上开 WAL。0.22.4：插件目录另有 Linux 上的 bubblewrap（bwrap）终端后端，以及 Singularity/Apptainer。0.22.5 / 0.23：Singularity 后端从核心挪进插件。0.23：旧内置浏览器工具已删，自动化只走 <code>browser_exec</code>（用过 Camofox 的会自动装 <code>camofox</code> 插件）；自己的 prompt / skill / toolset 若仍写 <code>browser_navigate</code> 等，改成 <code>browser_exec</code>。0.23.4：Desktop 对沙箱提出的文件夹和站点请求会弹出审批卡片。</p>
             <div class="tag-row"><span class="tag">sandbox</span><span class="tag">docker</span></div>
           </div>
           <div class="cmd">
@@ -1033,7 +1033,7 @@
         <article class="card accent-green searchable" data-keywords="update 更新 升级 backup docker cloud store 防火墙 firewall github token pm gc 重启 reboot pid">
           <div>
             <h3>更新到最新版</h3>
-            <p><code>--check</code> / <code>--plan</code> 只预览。<code>--backup</code> 拉取前给 <code>HERMES_HOME</code> 快照。Cloud / Docker：拉 <code>nousresearch/hermes-agent:stable</code>（或 <code>:latest</code>）；镜像安装会拒绝原地 <code>hermes update</code>；Microsoft Store 版走 Store 更新。0.22：更新会先建一套新的依赖环境，自检通过才切换；旧环境用 <code>hermes pm gc</code> 回收。0.22.3–0.22.7 的安装器桌面（.exe / .dmg）曾无新包；0.23.0 是带完整说明的捆绑发布（Electron 44）。0.23.1–0.23.3 进 CLI、Store、Docker / Cloud；安装器桌面（.exe / .dmg）这几版都没有新包，等下一次捆绑发布。<code>hermes update --force</code> 立刻停 gateway，不再排空。更新会先问要不要 stash 本地改动；Desktop 更新框显示阶段与真实 release notes，失败带输出与一键诊断上传。拒绝的稳定版会被压住、不再推荐。防火墙后更新检查失败时，先 <code>gh auth login</code> 或设置 <code>GITHUB_TOKEN</code>。</p>
+            <p><code>--check</code> / <code>--plan</code> 只预览。<code>--backup</code> 拉取前给 <code>HERMES_HOME</code> 快照。Cloud / Docker：拉 <code>nousresearch/hermes-agent:stable</code>（或 <code>:latest</code>）；镜像安装会拒绝原地 <code>hermes update</code>；Microsoft Store 版走 Store 更新。0.22：更新会先建一套新的依赖环境，自检通过才切换；旧环境用 <code>hermes pm gc</code> 回收。0.22.3–0.22.7 的安装器桌面（.exe / .dmg）曾无新包；0.23.0 是带完整说明的捆绑发布（Electron 44）。0.23.1–0.23.5 进 CLI、Store、Docker / Cloud；安装器桌面（.exe / .dmg）这几版都没有新包，等下一次捆绑发布。<code>hermes update --force</code> 立刻停 gateway，不再排空。更新会先问要不要 stash 本地改动；Desktop 更新框显示阶段与真实 release notes，失败带输出与一键诊断上传。拒绝的稳定版会被压住、不再推荐。防火墙后更新检查失败时，先 <code>gh auth login</code> 或设置 <code>GITHUB_TOKEN</code>。</p>
             <div class="tag-row"><span class="tag">update</span></div>
           </div>
           <div class="cmd">
@@ -1099,6 +1099,18 @@
           <div class="cmd">
             <code>hermes update --force</code>
             <button class="copy" type="button" data-copy="hermes update --force">复制</button>
+          </div>
+        </article>
+
+        <article class="card accent-green searchable" data-keywords="0.23.4 0.23.5 patch gateway migrate backends plugins config dashboard password OSC 7577 read_file search_files Gemini 4 Hydrogen Neon Carbon Solstice preflight OAuth compact v0.24.0">
+          <div>
+            <h3>0.23.4 / 0.23.5：仍是留给 v0.24.0 的 patch</h3>
+            <p>两版都明确把完整 curated notes 留给 v0.24.0，这里只写发布说明点了名、并经官方 CLI 文档核对过的操作。更新仍走 <code>hermes update</code>、Store、Docker / Cloud；安装器桌面（.exe / .dmg）没有新包。0.23.4（计量点 <code>8fc0374</code>，约 229 个 PR）：<code>hermes gateway migrate --backends</code>（可加 <code>--json</code>）只汇报本机旧的 serve/dashboard 后台服务及归属，不改服务；真正迁到 gateway 的 Webapp 用 <code>--backends --apply</code>（终端会确认，<code>--yes</code> 跳过；先 <code>--apply --dry-run</code> 看方案和阻断项；<code>--restore</code> 撤销已完成的迁移）。Dashboard 的 System 页有对应卡片。<code>hermes plugins config</code> 在终端改某个插件的设置；<code>hermes dashboard password</code> 不必再走 TTY 提示。Desktop 对沙箱的文件夹和站点请求会出审批卡片。Nous Portal、OpenRouter 与 Vertex 上有 Gemini 4 Hydrogen / Neon / Carbon。技能索引摘要长度可配 <code>skills.index_desc_limit</code>。另有网关客户端自报身份、偏慢的 profile 切换可重试指示，以及托管 scope 配置被安全与 URL 安全读取所遵守。0.23.5（计量点 <code>a428f53</code>，约 338 个 PR）：CLI 与 TUI 支持 OSC 7577 程序恢复协议；空闲的 gateway 会话在各条路由上后台压缩。<code>read_file</code> 可用负偏移从文件尾读取，也可列目录；<code>search_files</code> 会在内容搜索本身就是完整答案时明说。本地 gateway 启动前（Desktop、Docker 与 CLI）会跑一轮有边界的默认插件预检。插件 OAuth 条目可钉住 redirect URI。Solstice provider 改走无状态 Interactions API。Dashboard 出现「your dashboard is moving」提示；sessions 与 plugins 选择器可用方向键。profile 被重命名、移动或删除时，插件工作会绑在正确的 profile 上。</p>
+            <div class="tag-row"><span class="tag">0.23.5</span><span class="tag">v0.24.0</span></div>
+          </div>
+          <div class="cmd">
+            <code>hermes gateway migrate --backends --apply --dry-run</code>
+            <button class="copy" type="button" data-copy="hermes gateway migrate --backends --apply --dry-run">复制</button>
           </div>
         </article>
 
@@ -1358,7 +1370,7 @@
           <tr class="searchable" data-keywords="hermes tui cli 聊天 palette">
             <td>hermes / hermes --tui</td>
             <td>开始聊天。TUI 是推荐界面。</td>
-            <td><code>--cli</code> 强制经典 REPL；Ctrl+P 命令面板。0.22.3：经典 CLI 为字形记录、输入框下状态行、两行页眉。0.23：内联图片；<code>/rewind</code> / Esc Esc；挂到本机 gateway；旧版式 <code>display.cli_layout: classic</code>。</td>
+            <td><code>--cli</code> 强制经典 REPL；Ctrl+P 命令面板。0.22.3：经典 CLI 为字形记录、输入框下状态行、两行页眉。0.23：内联图片；<code>/rewind</code> / Esc Esc；挂到本机 gateway；旧版式 <code>display.cli_layout: classic</code>。0.23.5：CLI 与 TUI 支持 OSC 7577 程序恢复协议。</td>
           </tr>
           <tr class="searchable" data-keywords="setup portal wizard">
             <td>hermes setup --portal</td>
@@ -1368,12 +1380,12 @@
           <tr class="searchable" data-keywords="model provider oauth auth reasoning effort">
             <td>hermes model · hermes auth</td>
             <td>加 provider、OAuth、改默认模型；管凭据池。模型保存后跟 reasoning effort 步。</td>
-            <td>OpenRouter：<code>auth add openrouter --type oauth</code>。0.22：<code>hermes model</code> 里有 Local models；<code>hermes auth upgrade</code> 把免费身份升级成完整 Nous 账号。0.22.5：登录一律是设备登录，免费身份交接到账号，结果会显示登入的是谁。不要和会话里的 /model、/login 搞混。0.22.6：会话里 <code>/model reset</code> 只清会话钉。</td>
+            <td>OpenRouter：<code>auth add openrouter --type oauth</code>。0.22：<code>hermes model</code> 里有 Local models；<code>hermes auth upgrade</code> 把免费身份升级成完整 Nous 账号。0.22.5：登录一律是设备登录，免费身份交接到账号，结果会显示登入的是谁。不要和会话里的 /model、/login 搞混。0.22.6：会话里 <code>/model reset</code> 只清会话钉。0.23.4：Nous Portal、OpenRouter 与 Vertex 上有 Gemini 4 Hydrogen / Neon / Carbon。0.23.5：Solstice 改走无状态 Interactions API。</td>
           </tr>
           <tr class="searchable" data-keywords="continue resume -c -r thinking reasoning bedrock">
             <td>hermes -c / --resume</td>
             <td>恢复最近或指定会话。</td>
-            <td><code>--in dir</code> 先切目录再查会话。0.22 起推理默认跨恢复、分支和压缩回放。0.22.5：工作目录没了会给出明确提示。</td>
+            <td><code>--in dir</code> 先切目录再查会话。0.22 起推理默认跨恢复、分支和压缩回放。0.22.5：工作目录没了会给出明确提示。0.23.5：空闲的 gateway 会话会在各条路由上后台压缩；CLI / TUI 支持 OSC 7577 程序恢复。</td>
           </tr>
           <tr class="searchable" data-keywords="chat -q query oneshot">
             <td>hermes chat -q "…" · hermes -z</td>
@@ -1383,7 +1395,7 @@
           <tr class="searchable" data-keywords="gateway 消息 bot">
             <td>hermes gateway setup|run|status</td>
             <td>配置并运行 messaging gateway；0.22 起一台机器一个 gateway 服务所有 profile，单 profile 用 <code>hermes -p X gateway stop|start</code>。</td>
-            <td>WSL 用 run。<code>status</code> 会说明启动保护为什么拒绝；手动合并用 <code>gateway migrate --multiplex</code>；临时独立网关 <code>gateway.standalone: true</code>（将移除）。0.22.2 修了重启后误判 PID 不启动。</td>
+            <td>WSL 用 run。<code>status</code> 会说明启动保护为什么拒绝；手动合并用 <code>gateway migrate --multiplex</code>；临时独立网关 <code>gateway.standalone: true</code>（将移除）。0.22.2 修了重启后误判 PID 不启动。0.23.4：<code>gateway migrate --backends</code>（可加 <code>--json</code>）只汇报旧 serve/dashboard 后台服务及归属；迁到 gateway Webapp 用 <code>--backends --apply</code>（先 <code>--apply --dry-run</code>；<code>--restore</code> 撤销）。</td>
           </tr>
           <tr class="searchable" data-keywords="sessions recover repair optimize pin state.db writer">
             <td>hermes sessions …</td>
@@ -1397,7 +1409,7 @@
           </tr>
           <tr class="searchable" data-keywords="plugins catalog 插件 plugin-catalog 2 MiB 16 MiB">
             <td>hermes plugins</td>
-            <td>装/启停插件、memory provider、model provider、context engine。0.23：目录约 1,050+，含 Verified 层；无名字的 <code>hermes plugins update</code> 一次更新全部；可选 <code>plugins.auto_apply</code>。0.23.1：线上目录上限 2→16 MiB，否则静默回退到发行自带目录。</td>
+            <td>装/启停插件、memory provider、model provider、context engine。0.23：目录约 1,050+，含 Verified 层；无名字的 <code>hermes plugins update</code> 一次更新全部；可选 <code>plugins.auto_apply</code>。0.23.1：线上目录上限 2→16 MiB，否则静默回退到发行自带目录。0.23.4：<code>hermes plugins config</code> 在终端改插件设置。0.23.5：本地 gateway 启动前会跑默认插件预检；插件 OAuth 可钉住 redirect URI。</td>
             <td>无子命令进入交互屏；<code>search</code> / <code>pack install</code>。装/更新强制 <code>requires_hermes</code>；会破坏环境的更新会扣住。会话里 <code>/plugins update</code>、<code>/plugins auto-update</code>。</td>
           </tr>
           <tr class="searchable" data-keywords="tools toolsets">
@@ -1408,7 +1420,7 @@
           <tr class="searchable" data-keywords="skills browse install">
             <td>hermes skills browse|install</td>
             <td>浏览 Skills Hub、安装 skill；会话常驻用 <code>skills.auto_load</code>。</td>
-            <td>0.23：内置 skill 44 个；Office 合并为 <code>microsoft-office</code>。安装前会跑安全扫描；缺/禁用的 auto_load 名会跳过并打警告。</td>
+            <td>0.23：内置 skill 44 个；Office 合并为 <code>microsoft-office</code>。安装前会跑安全扫描；缺/禁用的 auto_load 名会跳过并打警告。0.23.4：索引摘要长度可配 <code>skills.index_desc_limit</code>。</td>
           </tr>
           <tr class="searchable" data-keywords="curator lock pin skill 锁">
             <td>hermes curator …</td>
@@ -1433,7 +1445,7 @@
           <tr class="searchable" data-keywords="update 升级 plan channel 频道 set-channel 防火墙">
             <td>hermes update</td>
             <td>按更新频道拉代码并重装依赖。</td>
-            <td>官方源码安装默认跟最新稳定版；追每个提交用 <code>--set-channel main</code>。<code>--check</code> / <code>--plan</code> 预览，<code>--backup</code> 先快照；镜像安装拒绝原地更新。0.22 起新环境自检通过才切换。0.23.0：Electron 44 捆绑桌面；更新前提问 stash；Desktop 失败框带输出与诊断上传。0.23.1–0.23.3：进 CLI / Store / Docker，安装器桌面无新包。<code>--force</code> 立刻停 gateway。拒绝的稳定版会被压住、不再推荐。</td>
+            <td>官方源码安装默认跟最新稳定版；追每个提交用 <code>--set-channel main</code>。<code>--check</code> / <code>--plan</code> 预览，<code>--backup</code> 先快照；镜像安装拒绝原地更新。0.22 起新环境自检通过才切换。0.23.0：Electron 44 捆绑桌面；更新前提问 stash；Desktop 失败框带输出与诊断上传。0.23.1–0.23.5：进 CLI / Store / Docker，安装器桌面无新包。<code>--force</code> 立刻停 gateway。拒绝的稳定版会被压住、不再推荐。</td>
           </tr>
           <tr class="searchable" data-keywords="backup import 迁移 snapshot">
             <td>hermes backup / import</td>
@@ -1458,7 +1470,7 @@
           <tr class="searchable" data-keywords="dashboard web refresh coalesce desktop">
             <td>hermes dashboard</td>
             <td>用网页管配置、密钥、会话、cron、skills、MCP/Connectors。</td>
-            <td>优先只读打开会话库；刷新 token 合并仍在；Desktop 侧 MCP 标签已换成 Connectors。0.22.4：WhatsApp 登出后可重新配对。</td>
+            <td>优先只读打开会话库；刷新 token 合并仍在；Desktop 侧 MCP 标签已换成 Connectors。0.22.4：WhatsApp 登出后可重新配对。0.23.4：<code>hermes dashboard password</code> 不必再走 TTY 提示即可设置密码。0.23.5：Dashboard 会出现「your dashboard is moving」提示。</td>
           </tr>
           <tr class="searchable" data-keywords="mcp 服务器 oauth login issuer">
             <td>hermes mcp · mcp login</td>
@@ -1688,7 +1700,7 @@
     </section>
 
 <footer class="page-footer">
-      <p>非官方中文速查，依据 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3" target="_blank" rel="noreferrer">Hermes Agent v0.23.3</a>（<code>caafe53</code>；经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2" target="_blank" rel="noreferrer">v0.23.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1" target="_blank" rel="noreferrer">v0.23.1</a>（<code>3b42157</code>）；自 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7" target="_blank" rel="noreferrer">v0.21.7</a> 起，经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0" target="_blank" rel="noreferrer">v0.22.0「Threshold Release」</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.2" target="_blank" rel="noreferrer">v0.22.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.3" target="_blank" rel="noreferrer">v0.22.3</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.4" target="_blank" rel="noreferrer">v0.22.4</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5" target="_blank" rel="noreferrer">v0.22.5</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.6" target="_blank" rel="noreferrer">v0.22.6</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.7" target="_blank" rel="noreferrer">v0.22.7</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0" target="_blank" rel="noreferrer">v0.23.0「The Hearth Release」</a>；0.22.1 已被 0.22.2 取代）与 <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noreferrer">官方文档</a> 整理，并于 2026-11-20 校对。v0.23.0 收编并补全了 0.22.1–0.22.7 的 curated notes；v0.23.1–v0.23.3 的完整 curated notes 留给 v0.24.0，本页只收发布说明点名的操作者变化（含插件目录 2→16 MiB，以及 0.23.2 / 0.23.3 点名的更新、回退链和模型）。命令与行为以官方文档为准；内容为静态快照。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
+      <p>非官方中文速查，依据 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5" target="_blank" rel="noreferrer">Hermes Agent v0.23.5</a>（<code>a428f53</code>；经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4" target="_blank" rel="noreferrer">v0.23.4</a>（<code>8fc0374</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3" target="_blank" rel="noreferrer">v0.23.3</a>（<code>caafe53</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2" target="_blank" rel="noreferrer">v0.23.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1" target="_blank" rel="noreferrer">v0.23.1</a>（<code>3b42157</code>）；自 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7" target="_blank" rel="noreferrer">v0.21.7</a> 起，经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0" target="_blank" rel="noreferrer">v0.22.0「Threshold Release」</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.2" target="_blank" rel="noreferrer">v0.22.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.3" target="_blank" rel="noreferrer">v0.22.3</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.4" target="_blank" rel="noreferrer">v0.22.4</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5" target="_blank" rel="noreferrer">v0.22.5</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.6" target="_blank" rel="noreferrer">v0.22.6</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.7" target="_blank" rel="noreferrer">v0.22.7</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0" target="_blank" rel="noreferrer">v0.23.0「The Hearth Release」</a>；0.22.1 已被 0.22.2 取代）与 <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noreferrer">官方文档</a> 整理，并于 2026-11-30 校对。v0.23.0 收编并补全了 0.22.1–0.22.7 的 curated notes；v0.23.1–v0.23.5 的完整 curated notes 留给 v0.24.0，本页只收发布说明点名的操作者变化（含 0.23.4 的 <code>gateway migrate --backends</code> / <code>plugins config</code> / <code>dashboard password</code>，以及 0.23.5 的 OSC 7577、<code>read_file</code> 负偏移和空闲会话后台压缩）。命令与行为以官方文档为准；内容为静态快照。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
       <span class="footer-mark">TOOLS / CHEATSHEETS</span>
     </footer>
   </main>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAtUtc": "2026-11-20",
+  "updatedAtUtc": "2026-11-30",
   "sources": [
     {
       "id": "matt-pocock-skills",
@@ -13,9 +13,9 @@
       "pinned": {
         "version": "1.3.2",
         "tag": "v1.3.2",
-        "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
-        "commitShort": "4ae2317",
-        "checkedAtUtc": "2026-11-02"
+        "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+        "commitShort": "255351f",
+        "checkedAtUtc": "2026-11-30"
       },
       "versionStrip": {
         "releasePillPrefix": "upstream v",
@@ -32,11 +32,11 @@
       "noticeHeading": "## Hermes Agent",
       "homepageVersionPattern": null,
       "pinned": {
-        "version": "0.23.3",
-        "tag": "v0.23.3",
-        "commit": "caafe5389ae585ef77387a962aee05b1bcf17029",
-        "commitShort": "caafe53",
-        "checkedAtUtc": "2026-11-20"
+        "version": "0.23.5",
+        "tag": "v0.23.5",
+        "commit": "a428f5344f777ccafe389c79d5b09384abef1437",
+        "commitShort": "a428f53",
+        "checkedAtUtc": "2026-11-30"
       },
       "versionStrip": {
         "releasePillPrefix": "v",

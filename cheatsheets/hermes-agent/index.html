@@ -739,12 +739,12 @@
           <span class="kicker">Hermes Agent Cheatsheet</span>
           <h1>Hermes Agent</h1>
         </div>
-        <p class="subtitle">Nous Research 的自改进 agent。先装好、先聊通，再叠 gateway、Bot Mode、skills、cron。当前钉在 v0.23.5（patch；经 v0.23.4；0.23.1–0.23.5 的完整 curated notes 仍留给 v0.24.0）。0.23.4：可用 <code>hermes gateway migrate --backends --apply</code> 把旧 serve/dashboard 后端迁到 gateway 的 Webapp，终端用 <code>hermes plugins config</code> 改插件设置，<code>hermes dashboard password</code> 不必再走 TTY 提示。0.23.5：CLI / TUI 支持 OSC 7577 程序恢复；空闲的 gateway 会话在各条路由上后台压缩；<code>read_file</code> 负偏移从文件尾读、也可列目录。v0.23.0「The Hearth Release」仍是带完整说明的小版本，并收编、补全 0.22.1–0.22.7：gateway 自带 Webapp（默认关），本机一个 gateway 拥有全部会话，多机 Desktop，终端内联图片与 <code>/rewind</code>；插件可批量/自动更新（目录 1,050+、Verified），付费 MCP 标价，<code>hermes curator lock</code>。0.23.1 操作者先记住：11 月 9 日起线上 <code>plugin-catalog.json</code> 超过旧 2 MiB 上限，装插件会静默回退到发行自带目录；本版把上限提到 16 MiB。升级前先看「从 0.22 升到 0.23」：旧 <code>browser_*</code> 只剩 <code>browser_exec</code>；Desktop 需 macOS 13+ / 64 位 Windows（Electron 44）；<code>hermes mcp serve</code> 改成 <code>hermes mcp-serve</code>。</p>
+        <p class="subtitle">Nous Research 的自改进 agent。先装好、先聊通，再叠 gateway、Bot Mode、skills、cron。当前钉在 v0.23.6（patch；经 v0.23.4 / v0.23.5；0.23.1–0.23.6 的完整 curated notes 仍留给 v0.24.0）。0.23.6：飞书 / Lark、QQ Bot、钉钉、微信从核心拆成插件——已经在用的家目录会自动装上对应插件；飞书默认装好，配好之前保持空闲。ByteRover 与 RetainDB 记忆源已移除。发布说明还点名：Desktop / Web 的 cron Inbox、<code>/loop --forever</code> 与 <code>--later</code>、逐聊 <code>/mute</code>、状态栏与 <code>/usage</code> 显示提示缓存冷热（及剩余时间）。0.23.4：可用 <code>hermes gateway migrate --backends --apply</code> 把旧 serve/dashboard 后端迁到 gateway 的 Webapp，终端用 <code>hermes plugins config</code> 改插件设置，<code>hermes dashboard password</code> 不必再走 TTY 提示。0.23.5：CLI / TUI 支持 OSC 7577 程序恢复；空闲的 gateway 会话在各条路由上后台压缩；<code>read_file</code> 负偏移从文件尾读、也可列目录。v0.23.0「The Hearth Release」仍是带完整说明的小版本，并收编、补全 0.22.1–0.22.7：gateway 自带 Webapp（默认关），本机一个 gateway 拥有全部会话，多机 Desktop，终端内联图片与 <code>/rewind</code>；插件可批量/自动更新（目录 1,050+、Verified），付费 MCP 标价，<code>hermes curator lock</code>。0.23.1 操作者先记住：11 月 9 日起线上 <code>plugin-catalog.json</code> 超过旧 2 MiB 上限，装插件会静默回退到发行自带目录；本版把上限提到 16 MiB。升级前先看「从 0.22 升到 0.23」：旧 <code>browser_*</code> 只剩 <code>browser_exec</code>；Desktop 需 macOS 13+ / 64 位 Windows（Electron 44）；<code>hermes mcp serve</code> 改成 <code>hermes mcp-serve</code>。</p>
         <div class="meta-row">
           <div class="version-strip" aria-label="version information">
-            <span class="version-pill">v0.23.5</span>
-            <span class="version-pill">tag v0.23.5</span>
-            <span class="version-pill">更新于 2026-11-30</span>
+            <span class="version-pill">v0.23.6</span>
+            <span class="version-pill">tag v0.23.6</span>
+            <span class="version-pill">更新于 2026-12-07</span>
           </div>
           <div class="top-actions">
             <button type="button" data-copy="hermes setup --portal">复制最快安装路径</button>
@@ -829,7 +829,7 @@
         <article class="card strong accent-green searchable" data-keywords="linux macos wsl termux install.sh 安装 update channel 频道">
           <div>
             <h3>在 Linux / macOS / WSL 安装</h3>
-            <p>官方一键脚本。装完 <code>source ~/.bashrc</code> 或对应 shell rc。0.22 起 musl Linux（Alpine、Void）也能装，托管安装的运行时是 Python 3.14（由 <code>hermes pm</code> 自动装）。已有安装用 <code>hermes update</code>，默认跟最新稳定版。Docker / Cloud 镜像跟 <code>nousresearch/hermes-agent:stable</code>（tag 形如 <code>v0.23.5</code>）；0.22 起基础镜像钉在 Debian 13 并带完整 Chromium，<code>stable</code> / <code>latest</code> 只在正式发布时移动。</p>
+            <p>官方一键脚本。装完 <code>source ~/.bashrc</code> 或对应 shell rc。0.22 起 musl Linux（Alpine、Void）也能装，托管安装的运行时是 Python 3.14（由 <code>hermes pm</code> 自动装）。已有安装用 <code>hermes update</code>，默认跟最新稳定版。Docker / Cloud 镜像跟 <code>nousresearch/hermes-agent:stable</code>（tag 形如 <code>v0.23.6</code>）；0.22 起基础镜像钉在 Debian 13 并带完整 Chromium，<code>stable</code> / <code>latest</code> 只在正式发布时移动。</p>
             <div class="tag-row"><span class="tag">install</span><span class="tag">unix</span></div>
           </div>
           <div class="cmd">
@@ -853,7 +853,7 @@
         <article class="card strong accent-amber searchable" data-keywords="gateway telegram discord slack whatsapp signal bot 消息 重新配对 topic 话题 Team Gateway thread_followup_silence">
           <div>
             <h3>接到 Telegram / Discord / Slack</h3>
-            <p>先保证 CLI 能聊。WSL / Docker / Termux 用 <code>hermes gateway run</code>，不要用 <code>start</code>。未授权私信可设 <code>unauthorized_dm_behavior: decline</code>（礼貌拒一次），也支持 <code>pair</code> / <code>ignore</code>。0.22：聊天不再按空闲 / 每日计时自动重置（<code>session_reset</code> 的 idle / daily 模式退役，还设着会打警告），只有 <code>/new</code>、<code>/reset</code> 开新会话；Discord / Telegram / Slack / Matrix 上 <code>/branch</code> 开一个兄弟线程（<code>--here</code> 保留旧行为）；Email 平台现在必须钉 <code>authserv_id</code>，没设之前收到的邮件会被丢弃。0.22.3：Telegram 私聊的话题转移要手动开。0.22.4：Dashboard 里 WhatsApp 登出后可以安全地重新配对。0.22.7 / 0.23：Team Gateway 上的 Telegram 通过把账号链到共享 bot 来接入；Slack 可选用 <code>thread_followup_silence</code>，压住未 @ 的线程跟帖。0.23：bot 互 ping 有 <code>max_hops</code>（默认 4）；Signal / Weixin / BlueBubbles / QQ / Yuanbao / WhatsApp Cloud 等消息适配器改成捆绑平台插件（对用户无感）。</p>
+            <p>先保证 CLI 能聊。WSL / Docker / Termux 用 <code>hermes gateway run</code>，不要用 <code>start</code>。未授权私信可设 <code>unauthorized_dm_behavior: decline</code>（礼貌拒一次），也支持 <code>pair</code> / <code>ignore</code>。0.22：聊天不再按空闲 / 每日计时自动重置（<code>session_reset</code> 的 idle / daily 模式退役，还设着会打警告），只有 <code>/new</code>、<code>/reset</code> 开新会话；Discord / Telegram / Slack / Matrix 上 <code>/branch</code> 开一个兄弟线程（<code>--here</code> 保留旧行为）；Email 平台现在必须钉 <code>authserv_id</code>，没设之前收到的邮件会被丢弃。0.22.3：Telegram 私聊的话题转移要手动开。0.22.4：Dashboard 里 WhatsApp 登出后可以安全地重新配对。0.22.7 / 0.23：Team Gateway 上的 Telegram 通过把账号链到共享 bot 来接入；Slack 可选用 <code>thread_followup_silence</code>，压住未 @ 的线程跟帖。0.23：bot 互 ping 有 <code>max_hops</code>（默认 4）；Signal / Weixin / BlueBubbles / QQ / Yuanbao / WhatsApp Cloud 等消息适配器改成捆绑平台插件（对用户无感）。0.23.6：飞书 / Lark、QQ Bot、钉钉、微信改为以插件而不是核心代码运行；已经在用它们的家目录会自动装上对应插件。飞书默认装好，配好之前保持空闲。发布说明还点名可选的 Matrix 补捞：gateway 宕机期间漏掉的消息，打开后可以补回来。WhatsApp Web 的构建版本钉在 <code>config.yaml</code>。</p>
             <div class="tag-row"><span class="tag">gateway</span><span class="tag">decline</span></div>
           </div>
           <div class="cmd">
@@ -901,7 +901,7 @@
         <article class="card accent-green searchable" data-keywords="记忆 memory 忘记 SOUL USER MEMORY AGENTS 文件">
           <div>
             <h3>它好像忘了我刚说的</h3>
-            <p><code>~/.hermes/memories/USER.md</code> / <code>MEMORY.md</code> 在会话开始冻结进 system prompt。存盘立刻生效，注入要等 <code>/new</code>。跨会话回忆靠 FTS <code>session_search</code>（支持 <code>after</code>/<code>before</code> 时间窗）。0.22：Honcho、Supermemory、Hindsight、Mem0、OpenViking、Holographic 等外部 memory provider 移到插件目录，升级或首次启动时自动迁移、数据保留；ByteRover、RetainDB 仍内置。手写格式的 MEMORY.md / USER.md 也能写入，被拒时会说明要改什么。</p>
+            <p><code>~/.hermes/memories/USER.md</code> / <code>MEMORY.md</code> 在会话开始冻结进 system prompt。存盘立刻生效，注入要等 <code>/new</code>。跨会话回忆靠 FTS <code>session_search</code>（支持 <code>after</code>/<code>before</code> 时间窗）。0.22：Honcho、Supermemory、Hindsight、Mem0、OpenViking、Holographic 等外部 memory provider 移到插件目录，升级或首次启动时自动迁移、数据保留。0.23.6 起 ByteRover、RetainDB 已移除，不再作为内置记忆源。手写格式的 MEMORY.md / USER.md 也能写入，被拒时会说明要改什么。</p>
             <div class="tag-row"><span class="tag">memory</span><span class="tag">snapshot</span></div>
           </div>
           <div class="cmd">
@@ -949,7 +949,7 @@
         <article class="card accent-green searchable" data-keywords="cron 定时 自动化 heartbeat 调度 continuity monitor DST timezone IANA 群聊 Group Chat">
           <div>
             <h3>定时任务（会记住上次）</h3>
-            <p>cron 会加载持久记忆；可开 continuity、每任务 notepad、monitor 模式；时区按 IANA，跨 DST 不漂。0.22：没钉模型的任务在触发时跟随你当前的主模型（要锁定就 pinned）；没送达模型的触发（如机器刚醒）会在 5 / 15 / 30 分钟后重跑；失败告警每次事故只发一条；<code>--paused</code> 建任务但先不启用；agent 可输出 <code>[CRON_FAILURE]</code> 主动判失败。会话内心跳仍用 <code>/heartbeat</code>。0.22.6：<code>hermes cron cancel</code>；每任务可设漏跑策略；Desktop cron 编辑器有 Stop。0.22.7：定时任务也可以发到 Desktop 群聊。</p>
+            <p>cron 会加载持久记忆；可开 continuity、每任务 notepad、monitor 模式；时区按 IANA，跨 DST 不漂。0.22：没钉模型的任务在触发时跟随你当前的主模型（要锁定就 pinned）；没送达模型的触发（如机器刚醒）会在 5 / 15 / 30 分钟后重跑；失败告警每次事故只发一条；<code>--paused</code> 建任务但先不启用；agent 可输出 <code>[CRON_FAILURE]</code> 主动判失败。会话内心跳仍用 <code>/heartbeat</code>。0.22.6：<code>hermes cron cancel</code>；每任务可设漏跑策略；Desktop cron 编辑器有 Stop。0.22.7：定时任务也可以发到 Desktop 群聊。0.23.6 发布说明点名：Desktop 与 Web 增加 cron Inbox，定时任务的结果可以在原地接着处理。完整说明留给 v0.24.0。</p>
             <div class="tag-row"><span class="tag">cron</span><span class="tag">DST</span></div>
           </div>
           <div class="cmd">
@@ -1033,7 +1033,7 @@
         <article class="card accent-green searchable" data-keywords="update 更新 升级 backup docker cloud store 防火墙 firewall github token pm gc 重启 reboot pid">
           <div>
             <h3>更新到最新版</h3>
-            <p><code>--check</code> / <code>--plan</code> 只预览。<code>--backup</code> 拉取前给 <code>HERMES_HOME</code> 快照。Cloud / Docker：拉 <code>nousresearch/hermes-agent:stable</code>（或 <code>:latest</code>）；镜像安装会拒绝原地 <code>hermes update</code>；Microsoft Store 版走 Store 更新。0.22：更新会先建一套新的依赖环境，自检通过才切换；旧环境用 <code>hermes pm gc</code> 回收。0.22.3–0.22.7 的安装器桌面（.exe / .dmg）曾无新包；0.23.0 是带完整说明的捆绑发布（Electron 44）。0.23.1–0.23.5 进 CLI、Store、Docker / Cloud；安装器桌面（.exe / .dmg）这几版都没有新包，等下一次捆绑发布。<code>hermes update --force</code> 立刻停 gateway，不再排空。更新会先问要不要 stash 本地改动；Desktop 更新框显示阶段与真实 release notes，失败带输出与一键诊断上传。拒绝的稳定版会被压住、不再推荐。防火墙后更新检查失败时，先 <code>gh auth login</code> 或设置 <code>GITHUB_TOKEN</code>。</p>
+            <p><code>--check</code> / <code>--plan</code> 只预览。<code>--backup</code> 拉取前给 <code>HERMES_HOME</code> 快照。Cloud / Docker：拉 <code>nousresearch/hermes-agent:stable</code>（或 <code>:latest</code>）；镜像安装会拒绝原地 <code>hermes update</code>；Microsoft Store 版走 Store 更新。0.22：更新会先建一套新的依赖环境，自检通过才切换；旧环境用 <code>hermes pm gc</code> 回收。0.22.3–0.22.7 的安装器桌面（.exe / .dmg）曾无新包；0.23.0 是带完整说明的捆绑发布（Electron 44）。0.23.1–0.23.6 进 CLI、Store、Docker / Cloud；安装器桌面（.exe / .dmg）这几版都没有新包，等下一次捆绑发布。<code>hermes update --force</code> 立刻停 gateway，不再排空。更新会先问要不要 stash 本地改动；Desktop 更新框显示阶段与真实 release notes，失败带输出与一键诊断上传。拒绝的稳定版会被压住、不再推荐。防火墙后更新检查失败时，先 <code>gh auth login</code> 或设置 <code>GITHUB_TOKEN</code>。</p>
             <div class="tag-row"><span class="tag">update</span></div>
           </div>
           <div class="cmd">
@@ -1114,6 +1114,19 @@
           </div>
         </article>
 
+        <article class="card accent-green searchable" data-keywords="0.23.6 patch Feishu Lark QQ 钉钉 DingTalk 微信 Weixin plugin ByteRover RetainDB cron Inbox loop forever later mute usage cache v0.24.0">
+          <div>
+            <h3>0.23.6：仍是留给 v0.24.0 的 patch</h3>
+            <p>0.23.6（计量点 <code>a6d60ed</code>，发布说明写约 586 个 PR / 2,533 次非合并提交）把 v0.23.5 之后的窗口滚进稳定版，供 GitHub 发布（CLI 与安装器）、Microsoft Store、Docker 与 Hermes Cloud 使用。完整 curated notes 仍留给 v0.24.0，这里只写发布说明点了名的操作者变化。更新仍走 <code>hermes update</code>、Store、Docker / Cloud（<code>nousresearch/hermes-agent:stable</code> 或 <code>:latest</code>）；安装器桌面（.exe / .dmg）本版没有新包。对部分环境有影响的两项：飞书 / Lark、QQ Bot、钉钉、微信从核心拆成插件，已经在用的家目录会自动装上对应插件；飞书默认装好，配好之前保持空闲。ByteRover 与 RetainDB 记忆源已移除。发布说明还点名、完整说明留给 v0.24.0 的项包括：Desktop / Web 的 cron Inbox；<code>/loop --forever</code> 与 <code>--later</code>；逐聊开关 <code>/mute</code>；状态栏与 <code>/usage</code> 显示提示缓存是热的还是冷的（及剩余时间）；主频道在 Nous Portal 登录即将过期时发出警告；可选的 Matrix 补捞；agent-CLI provider 可按 profile 汇集多个登录；窗口计划的模型选择器里有成本倍率；WhatsApp Web 构建版本钉在配置里；斜杠命令收口（<code>/verbose</code> 成为统一的详细程度命令，若干命令并进父命令）；llm-wiki 技能可选的 typed-graph 模式；以及更快的插件 / 包管理通道和一批新的插件目录条目。</p>
+            <div class="tag-row"><span class="tag">0.23.6</span><span class="tag">v0.24.0</span></div>
+          </div>
+          <div class="cmd">
+            <code>hermes update</code>
+            <button class="copy" type="button" data-copy="hermes update">复制</button>
+          </div>
+        </article>
+
+
         <article class="card accent-green searchable" data-keywords="0.22.3 0.22.4 patch 建议胶囊 suggestion pill whatsapp 重新配对 空依赖 plugins update auto_prune 0.23.0 nemotron loop">
           <div>
             <h3>0.22.3 / 0.22.4：大窗口说明延后，小修复已落地</h3>
@@ -1177,7 +1190,7 @@
         <article class="card accent-amber searchable" data-keywords="goal ralph 持续 目标">
           <div>
             <h3>让它围着一个目标继续干</h3>
-            <p>Hermes 对 Ralph loop 的实现。辅助模型判断是否完成；真人消息会打断循环。CLI/TUI 的 live dock 显示当前 <code>/goal</code> 与排队提示。0.22：<code>/goal</code> 在 CLI、Desktop 和消息平台上行为一致，judge 会等子代理跑完；<code>/goal pause for now</code> 不再覆盖目标；Desktop 输入框上方有 Goal / Loop / Heartbeat 卡片，可暂停、恢复、停止。0.22.3：CLI 和 TUI 里 <code>/loop</code> 有一行实时倒计时。</p>
+            <p>Hermes 对 Ralph loop 的实现。辅助模型判断是否完成；真人消息会打断循环。CLI/TUI 的 live dock 显示当前 <code>/goal</code> 与排队提示。0.22：<code>/goal</code> 在 CLI、Desktop 和消息平台上行为一致，judge 会等子代理跑完；<code>/goal pause for now</code> 不再覆盖目标；Desktop 输入框上方有 Goal / Loop / Heartbeat 卡片，可暂停、恢复、停止。0.22.3：CLI 和 TUI 里 <code>/loop</code> 有一行实时倒计时。0.23.6 发布说明点名：<code>/loop --forever</code> 与 <code>--later</code>（完整说明留给 v0.24.0）。</p>
             <div class="tag-row"><span class="tag">goal</span><span class="tag">dock</span></div>
           </div>
           <div class="cmd">
@@ -1544,7 +1557,7 @@
           </tr>
           <tr class="searchable" data-keywords="login nous 登录">
             <td>/login</td>
-            <td>会话内登 Nous。离回合：链接与码进会话，浏览器确认后生效。群聊会拒绝；Slack 用 /hermes login。0.22：免费身份用户在 DM 里 /login 升级成完整账号。0.22.5：登录一律是设备登录，免费身份交接到你的账号，结果会显示是谁登入。</td>
+            <td>会话内登 Nous。离回合：链接与码进会话，浏览器确认后生效。群聊会拒绝；Slack 用 /hermes login。0.22：免费身份用户在 DM 里 /login 升级成完整账号。0.22.5：登录一律是设备登录，免费身份交接到你的账号，结果会显示是谁登入。0.23.6 发布说明点名：主频道会在 Nous Portal 登录即将过期前发出警告（完整说明留给 v0.24.0）。</td>
             <td>/login</td>
           </tr>
           <tr class="searchable" data-keywords="model 切换 会话 reasoning effort reset Daybreak">
@@ -1632,10 +1645,15 @@
             <td>跨 turn 追求一个目标，直到 judge 认为完成。</td>
             <td>/goal 把 CI 修绿</td>
           </tr>
+          <tr class="searchable" data-keywords="mute 静音 逐聊 toggle">
+            <td>/mute</td>
+            <td>0.23.6 发布说明点名：按聊天开关静音，完整说明留给 v0.24.0。</td>
+            <td>/mute</td>
+          </tr>
           <tr class="searchable" data-keywords="loop 倒计时 countdown ralph">
             <td>/loop</td>
-            <td>0.22.3：CLI 和 TUI 里有一行实时倒计时，显示循环还要多久。和 <code>/goal</code> 一起看 live dock。</td>
-            <td>/loop</td>
+            <td>0.22.3：CLI 和 TUI 里有一行实时倒计时，显示循环还要多久。和 <code>/goal</code> 一起看 live dock。0.23.6 发布说明点名 <code>/loop --forever</code> 与 <code>--later</code>，完整说明留给 v0.24.0。</td>
+            <td>/loop --forever</td>
           </tr>
           <tr class="searchable" data-keywords="heartbeat 心跳 会话内">
             <td>/heartbeat</td>
@@ -1659,8 +1677,8 @@
           </tr>
           <tr class="searchable" data-keywords="focus verbose statusbar 显示">
             <td>/focus · /verbose · /statusbar</td>
-            <td>只显示最终回复；工具输出详细程度；状态栏（缓存命中/延迟等）。</td>
-            <td>/focus on</td>
+            <td>只显示最终回复；工具输出详细程度；状态栏（缓存命中/延迟等）。0.23.6 发布说明点名斜杠命令收口：<code>/verbose</code> 成为统一的详细程度命令，若干命令并进各自的父命令；状态栏与 <code>/usage</code> 会显示提示缓存是热的还是冷的，以及剩余时间。完整说明留给 v0.24.0。</td>
+            <td>/verbose</td>
           </tr>
           <tr class="searchable" data-keywords="plugins mcp reload">
             <td>/plugins · /reload-mcp</td>
@@ -1700,7 +1718,7 @@
     </section>
 
 <footer class="page-footer">
-      <p>非官方中文速查，依据 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5" target="_blank" rel="noreferrer">Hermes Agent v0.23.5</a>（<code>a428f53</code>；经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4" target="_blank" rel="noreferrer">v0.23.4</a>（<code>8fc0374</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3" target="_blank" rel="noreferrer">v0.23.3</a>（<code>caafe53</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2" target="_blank" rel="noreferrer">v0.23.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1" target="_blank" rel="noreferrer">v0.23.1</a>（<code>3b42157</code>）；自 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7" target="_blank" rel="noreferrer">v0.21.7</a> 起，经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0" target="_blank" rel="noreferrer">v0.22.0「Threshold Release」</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.2" target="_blank" rel="noreferrer">v0.22.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.3" target="_blank" rel="noreferrer">v0.22.3</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.4" target="_blank" rel="noreferrer">v0.22.4</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5" target="_blank" rel="noreferrer">v0.22.5</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.6" target="_blank" rel="noreferrer">v0.22.6</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.7" target="_blank" rel="noreferrer">v0.22.7</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0" target="_blank" rel="noreferrer">v0.23.0「The Hearth Release」</a>；0.22.1 已被 0.22.2 取代）与 <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noreferrer">官方文档</a> 整理，并于 2026-11-30 校对。v0.23.0 收编并补全了 0.22.1–0.22.7 的 curated notes；v0.23.1–v0.23.5 的完整 curated notes 留给 v0.24.0，本页只收发布说明点名的操作者变化（含 0.23.4 的 <code>gateway migrate --backends</code> / <code>plugins config</code> / <code>dashboard password</code>，以及 0.23.5 的 OSC 7577、<code>read_file</code> 负偏移和空闲会话后台压缩）。命令与行为以官方文档为准；内容为静态快照。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
+      <p>非官方中文速查，依据 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6" target="_blank" rel="noreferrer">Hermes Agent v0.23.6</a>（<code>a6d60ed</code>；经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5" target="_blank" rel="noreferrer">v0.23.5</a>（<code>a428f53</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4" target="_blank" rel="noreferrer">v0.23.4</a>（<code>8fc0374</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3" target="_blank" rel="noreferrer">v0.23.3</a>（<code>caafe53</code>）、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.2" target="_blank" rel="noreferrer">v0.23.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1" target="_blank" rel="noreferrer">v0.23.1</a>（<code>3b42157</code>）；自 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7" target="_blank" rel="noreferrer">v0.21.7</a> 起，经 <a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.0" target="_blank" rel="noreferrer">v0.22.0「Threshold Release」</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.2" target="_blank" rel="noreferrer">v0.22.2</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.3" target="_blank" rel="noreferrer">v0.22.3</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.4" target="_blank" rel="noreferrer">v0.22.4</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5" target="_blank" rel="noreferrer">v0.22.5</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.6" target="_blank" rel="noreferrer">v0.22.6</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.7" target="_blank" rel="noreferrer">v0.22.7</a>、<a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0" target="_blank" rel="noreferrer">v0.23.0「The Hearth Release」</a>；0.22.1 已被 0.22.2 取代）与 <a href="https://hermes-agent.nousresearch.com/docs/" target="_blank" rel="noreferrer">官方文档</a> 整理，并于 2026-12-07 校对。v0.23.0 收编并补全了 0.22.1–0.22.7 的 curated notes；v0.23.1–v0.23.6 的完整 curated notes 留给 v0.24.0，本页只收发布说明点名的操作者变化（含 0.23.6 的飞书 / QQ / 钉钉 / 微信改走插件、以及 ByteRover / RetainDB 移除；0.23.4 的 <code>gateway migrate --backends</code> / <code>plugins config</code> / <code>dashboard password</code>；0.23.5 的 OSC 7577、<code>read_file</code> 负偏移和空闲会话后台压缩）。命令与行为以官方文档为准；内容为静态快照。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
       <span class="footer-mark">TOOLS / CHEATSHEETS</span>
     </footer>
   </main>

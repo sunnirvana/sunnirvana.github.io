@@ -738,12 +738,12 @@
           <span class="kicker">Codex / Claude Code Cheatsheet</span>
           <h1>Matt Pocock Skills</h1>
         </div>
-        <p class="subtitle">按项目工作场景查命令。先初始化一次，再按“想清楚、拆 spec/tickets、写代码（逐个 ticket 或整份 spec 并发）、调问题、改结构、做 review、写 PR、收工复盘”选 skill。v1.3 起 <code>$implement-spec</code>、<code>$pr</code>、<code>$retro</code> 转正进 engineering，术语表改名 <code>GLOSSARY.md</code>。v1.3.2 收进此前 main 上的这些修补（见下方各项）：<code>$implement</code> 先取 ticket 并复述标题，<code>$tdd</code> 的 seam 标注能抓什么 / 漏什么，<code>$grilling</code> 的问题改成「答 yes 即采纳推荐」。main@4ae2317：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派新的 implementer 子 agent；派子 agent 的 skill 统一要求<strong>新开上下文</strong>，不要 fork 当前会话；<code>$setup-matt-pocock-skills</code> 补齐可达仓库、legacy CONTEXT.md 与 tracker 模板。main@abeeaf9（含此前 main@5863806）：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action——那些是 CI 厂商把任务接上的接线，不是任务本身；Explore 会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；description 已加引号，用 <code>npx skills add</code> 不会再因为 YAML 把冒号当成嵌套映射而跳过这个 skill。main@255351f：<code>$chief-of-staff</code> 收成两件事——把工作委托给新开上下文的子 agent，并把学到的写进带日期与提交引用的 wiki；转述先讲结果和要你拍板的事，环境改进改成碰到摩擦后再提议；<code>$to-tickets</code> 的 Parent 改为可选，有父 issue 时先写标题再写编号；<code>$domain-modeling</code> 的术语定义里加粗并交代与其他术语的关系。</p>
+        <p class="subtitle">按项目工作场景查命令。先初始化一次，再按“想清楚、拆 spec/tickets、写代码（逐个 ticket 或整份 spec 并发）、调问题、改结构、做 review、写 PR、收工复盘”选 skill。v1.3 起 <code>$implement-spec</code>、<code>$pr</code>、<code>$retro</code> 转正进 engineering，术语表改名 <code>GLOSSARY.md</code>。v1.3.2 收进此前 main 上的这些修补（见下方各项）：<code>$implement</code> 先取 ticket 并复述标题，<code>$tdd</code> 的 seam 标注能抓什么 / 漏什么，<code>$grilling</code> 的问题改成「答 yes 即采纳推荐」。main@4ae2317：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派新的 implementer 子 agent；派子 agent 的 skill 统一要求<strong>新开上下文</strong>，不要 fork 当前会话；<code>$setup-matt-pocock-skills</code> 补齐可达仓库、legacy CONTEXT.md 与 tracker 模板。main@abeeaf9（含此前 main@5863806）：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action——那些是 CI 厂商把任务接上的接线，不是任务本身；Explore 会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；description 已加引号，用 <code>npx skills add</code> 不会再因为 YAML 把冒号当成嵌套映射而跳过这个 skill。main@255351f：<code>$chief-of-staff</code> 收成两件事——把工作委托给新开上下文的子 agent，并把学到的写进带日期与提交引用的 wiki；转述先讲结果和要你拍板的事，环境改进改成碰到摩擦后再提议；<code>$to-tickets</code> 的 Parent 改为可选，有父 issue 时先写标题再写编号；<code>$domain-modeling</code> 的术语定义里加粗并交代与其他术语的关系。main@3e16bfa：新增 in-progress 的 <code>$perfect-docs</code>，用来对照文档站目标态（每种使用模式先放 Quick start；Learn / Guides / Reference 各管一类事实，并带自动检查）。<code>$implement</code> 做完先提交再叫 <code>$code-review</code>，修复另开一次提交，并连同 ticket 的 spec 一起取回；<code>$code-review</code> 也会审暂存、未暂存和新文件。<code>$implement-spec</code> 父会话把包括调试在内的动手活都交给子 agent，把 PR 标成 ready 之前会重写正文并评论审查报告。<code>$grilling</code> 不再在子 agent 还在探索时继续向你提问。<code>$handoff</code> 开头写明日期时间，并提醒下一轮先核对这些主张是否过时。<code>$setup-matt-pocock-skills</code> 按有界上下文提供 <code>GLOSSARY-MAP.md</code>，GitLab 仓库用 <code>$pr</code> 写 MR，GitHub frontier 经 API 读地图子 issue。<code>$prototype</code> 动手前必须先读 <code>LOGIC.md</code> 或 <code>UI.md</code>；<code>$wayfinder</code> 的原型票跟 <code>$prototype</code> 走；<code>$domain-modeling</code> 在代码已经改走时写新 ADR、删旧 ADR；<code>$improve-codebase-architecture</code> 在追问循环一开始就加载它；<code>$retro</code> 把 writing-for-agents 范围限定在 steering 文件，给你的报告仍用可读散文。</p>
         <div class="meta-row">
           <div class="version-strip" aria-label="version information">
             <span class="version-pill">upstream v1.3.2</span>
-            <span class="version-pill">main@255351f</span>
-            <span class="version-pill">更新于 2026-11-30</span>
+            <span class="version-pill">main@3e16bfa</span>
+            <span class="version-pill">更新于 2026-12-07</span>
           </div>
           <div class="top-actions">
             <button type="button" data-copy="$ask-matt 我现在要做的事是：">复制万能入口</button>
@@ -776,7 +776,7 @@
         <article class="step searchable" data-step="01" data-keywords="初始化 setup 项目 第一次 配置 issue tracker labels domain docs glossary">
           <div>
             <h3>项目只跑一次</h3>
-            <p>配置 issue tracker、triage labels、领域文档位置（<code>GLOSSARY.md</code> + <code>docs/adr/</code>）。之后其他 engineering skills 会读这些约定。</p>
+            <p>配置 issue tracker、triage labels、领域文档位置（默认一份 <code>GLOSSARY.md</code> + <code>docs/adr/</code>；探测到多个有界上下文时才询问是否写 <code>GLOSSARY-MAP.md</code>，不再靠 JavaScript workspace 文件判断）。GitLab 仓库会在 issue-tracker 摘要里写明用 <code>$pr</code> 写 merge request 正文。跑完不再猜测并列举「哪些 skill 会读这些配置」。之后其他 engineering skills 会读这些约定。</p>
           </div>
           <div class="cmd">
             <code>$setup-matt-pocock-skills</code>
@@ -787,7 +787,7 @@
         <article class="step searchable" data-step="02" data-keywords="需求 澄清 计划 设计 面试 grill docs glossary adr">
           <div>
             <h3>先把需求问清楚</h3>
-            <p>新功能、重要改动、方案还模糊时用。会一边追问，一边把术语写进 <code>GLOSSARY.md</code>、把决定写成 ADR。main@255351f 起，定义里提到另一个术语表词时要加粗，并用句子说明两者怎么关联（见 <code>$domain-modeling</code> 的术语格式）。</p>
+            <p>新功能、重要改动、方案还模糊时用。会一边追问，一边把术语写进 <code>GLOSSARY.md</code>、把决定写成 ADR。main@255351f 起，定义里提到另一个术语表词时要加粗，并用句子说明两者怎么关联（见 <code>$domain-modeling</code> 的术语格式）。main@3e16bfa：代码已经按新决定改走时，以代码为准写一份新 ADR（在 Considered Options 写明丢掉的旧做法），并删除旧 ADR（Git 里还在）；可选的 Status 字段已去掉，因为它会过时。有界上下文会链到 Fowler 的说明。</p>
           </div>
           <div class="cmd">
             <code>$grill-with-docs 我想做……</code>
@@ -809,7 +809,7 @@
         <article class="step searchable" data-step="04" data-keywords="实现 测试 TDD red green refactor 写代码 bug feature implement-spec 并发">
           <div>
             <h3>用测试驱动实现</h3>
-            <p>逐个 ticket 用 <code>$implement</code>（内部跑 <code>$tdd</code>，ticket 之间清上下文）；想一次跑完整份 spec 就用 <code>$implement-spec</code>。</p>
+            <p>逐个 ticket 用 <code>$implement</code>（内部跑 <code>$tdd</code>，做完先提交再 <code>$code-review</code>，修复另开提交；ticket 之间清上下文）；想一次跑完整份 spec 就用 <code>$implement-spec</code>（父会话把包括调试在内的动手活都交给子 agent）。</p>
           </div>
           <div class="cmd">
             <code>$implement 实现这个 ticket</code>
@@ -876,7 +876,7 @@
         <article class="card strong accent-blue searchable" data-keywords="implement-spec 整份 spec 并发 parallel task graph frontier worktree integration branch subagent 子 agent 合并 merger">
           <div>
             <h3>一次跑完整份 spec</h3>
-            <p>已有 spec + 带 blocking edges 的 tickets 时用（user-invoked）。把 tickets 当 <strong>task graph</strong>：对已就绪的 <strong>frontier</strong> 并发派 implementer 子 agent——<strong>每个 ticket 一个全新上下文的 implementer</strong>（不要 fork 当前会话），各自在独立 worktree/分支上用 <code>$tdd</code> 实现，完成前先把 integration 分支最新提交并进自己分支，再由 merger 子 agent 合入同一条 <strong>integration branch</strong>；全部完成后跑一次 <code>$code-review</code>，并用一个新的 implementer 统一修复。目标是 integration 分支，不是 PR：只有 tracker 靠 PR 关单或你要求时，才在第一次合并后开 draft PR。没配 tracker 会让你先跑 <code>$setup-matt-pocock-skills</code>。</p>
+            <p>已有 spec + 带 blocking edges 的 tickets 时用（user-invoked）。把 tickets 当 <strong>task graph</strong>：对已就绪的 <strong>frontier</strong> 并发派 implementer 子 agent——<strong>每个 ticket 一个全新上下文的 implementer</strong>（不要 fork 当前会话），各自在独立 worktree/分支上用 <code>$tdd</code> 实现，完成前先把 integration 分支最新提交并进自己分支，再由 merger 子 agent 合入同一条 <strong>integration branch</strong>；全部完成后跑一次 <code>$code-review</code>，并用一个新的 implementer 统一修复。main@3e16bfa：父会话把包括调试在内的动手活都交给子 agent，好让自己的上下文撑完整份 spec；若已开 draft PR，标成 ready 之前会重写正文（保留关单引用），并把 code-review 的报告评论上去。目标是 integration 分支，不是 PR：只有 tracker 靠 PR 关单或你要求时，才在第一次合并后开 draft PR。没配 tracker 会让你先跑 <code>$setup-matt-pocock-skills</code>。</p>
             <div class="tag-row"><span class="tag">implement-spec</span><span class="tag">并发</span><span class="tag">worktree</span></div>
           </div>
           <div class="cmd">
@@ -888,7 +888,7 @@
         <article class="card strong accent-green searchable" data-keywords="review code-review pr branch diff standards spec pull request 代码审查">
           <div>
             <h3>Code review 一个分支或 PR</h3>
-            <p>从指定 commit、branch、tag 或 merge-base 开始，对 diff 做 standards 和 spec 两条线审查。两条线并行派子 agent，各自<strong>新开上下文</strong>，再汇总。</p>
+            <p>从指定 commit、branch、tag 或 merge-base 开始，对 diff 做 standards 和 spec 两条线审查。两条线并行派子 agent，各自<strong>新开上下文</strong>，再汇总。main@3e16bfa 起也会审未提交的工作：暂存改动、未暂存改动和新文件（描述里写明可用于 work-in-progress）。</p>
             <div class="tag-row"><span class="tag">code-review</span><span class="tag">PR</span><span class="tag">diff</span></div>
           </div>
           <div class="cmd">
@@ -912,7 +912,7 @@
         <article class="card strong accent-amber searchable" data-keywords="retro retrospective 复盘 回顾 session environment steering AGENTS.md coding standards deterministic checks guardrail mechanical judgement linter pre-commit CI tooling information access 收工">
           <div>
             <h3>收工后给会话做复盘</h3>
-            <p>v1.3 起转正进 engineering，是主流程最后一步（<code>$code-review</code> 之后），user-invoked，不再标 stub。改的是 agent 的<strong>环境</strong>而不是代码：导航指针、自动检查、coding standards、steering 文件、tool 经济性、no-ops、信息获取，按严重程度排序。先读仓库已有的 lint/check/CI；完全没有 guardrail 本身就是 finding。机械违规默认落成 deterministic check（linter / pre-commit / CI），<code>CODING_STANDARDS.md</code> 只留给需要判断的 judgement calls。最好在被复盘的会话里、清上下文之前跑；清了就把会话日志指给它。</p>
+            <p>v1.3 起转正进 engineering，是主流程最后一步（<code>$code-review</code> 之后），user-invoked，不再标 stub。改的是 agent 的<strong>环境</strong>而不是代码：导航指针、自动检查、coding standards、steering 文件、tool 经济性、no-ops、信息获取，按严重程度排序。先读仓库已有的 lint/check/CI；完全没有 guardrail 本身就是 finding。机械违规默认落成 deterministic check（linter / pre-commit / CI），<code>CODING_STANDARDS.md</code> 只留给需要判断的 judgement calls。main@3e16bfa：第一步读的 <code>$writing-for-agents</code> 风格指南只约束 steering 文件，给你看的复盘报告仍用可读散文。最好在被复盘的会话里、清上下文之前跑；清了就把会话日志指给它。</p>
             <div class="tag-row"><span class="tag">retro</span><span class="tag">deterministic checks</span><span class="tag">主流程收尾</span></div>
           </div>
           <div class="cmd">
@@ -924,7 +924,7 @@
         <article class="card accent-amber searchable" data-keywords="架构 复杂 模块 deep module codebase design 重构 seam">
           <div>
             <h3>代码开始变乱</h3>
-            <p>扫描正在改的区域，找 deepening 机会。先看你指定的方向，否则沿 commit 历史找热点，不扫没人动的角落。领域命名以 <code>GLOSSARY.md</code> 为准。探索子 agent <strong>新开上下文</strong>。</p>
+            <p>扫描正在改的区域，找 deepening 机会。先看你指定的方向，否则沿 commit 历史找热点，不扫没人动的角落。领域命名以 <code>GLOSSARY.md</code> 为准。探索子 agent <strong>新开上下文</strong>。main@3e16bfa：选中候选后进入追问循环时，一开始就同时加载 <code>$domain-modeling</code>，好判断什么时候值得写 ADR。</p>
             <div class="tag-row"><span class="tag">架构</span><span class="tag">复杂度</span><span class="tag">模块边界</span></div>
           </div>
           <div class="cmd">
@@ -960,7 +960,7 @@
         <article class="card accent-blue searchable" data-keywords="实现 PRD issues implement work 开发 ticket 逐个">
           <div>
             <h3>逐个 ticket 开发</h3>
-            <p>已经有 spec 或 tickets、想自己一张张推进时用。在预先约定的 seam 上跑 <code>$tdd</code>，收尾再 <code>$code-review</code>；每张 ticket 之间清一次上下文。想让 agent 并发跑完整份 spec，改用 <code>$implement-spec</code>。</p>
+            <p>已经有 spec 或 tickets、想自己一张张推进时用。在预先约定的 seam 上跑 <code>$tdd</code>，做完先提交再叫 <code>$code-review</code>，审查修复另开一次提交；每张 ticket 之间清一次上下文。传 ticket 引用时会连同它的 spec 一起取回（看见 <code>$to-spec</code> 里约好的测试缝）。想让 agent 并发跑完整份 spec，改用 <code>$implement-spec</code>。</p>
             <div class="tag-row"><span class="tag">实现</span><span class="tag">已有任务</span></div>
           </div>
           <div class="cmd">
@@ -972,7 +972,7 @@
         <article class="card accent-blue searchable" data-keywords="wayfinder huge feature greenfield large project planning decision map 大项目">
           <div>
             <h3>规划很大的工作</h3>
-            <p>工作超出单轮上下文时，用 wayfinder 画 <strong>decision tickets</strong> 地图。地图清完后走 <code>$to-spec</code>，不要直接 <code>$implement</code>。research 子 agent 各自<strong>新开上下文</strong>。</p>
+            <p>工作超出单轮上下文时，用 wayfinder 画 <strong>decision tickets</strong> 地图。地图清完后走 <code>$to-spec</code>，不要直接 <code>$implement</code>。research 子 agent 各自<strong>新开上下文</strong>。main@3e16bfa：原型类 ticket 改走 <code>$prototype</code> 技能本身（先读 <code>LOGIC.md</code> / <code>UI.md</code>），不再只凭 wayfinder 自己的一行摘要开工。</p>
             <div class="tag-row"><span class="tag">wayfinder</span><span class="tag">大项目</span></div>
           </div>
           <div class="cmd">
@@ -996,7 +996,7 @@
         <article class="card accent-amber searchable" data-keywords="wizard bash 手工 密钥 secrets dashboard 一次性 迁移 配置 人类才能做">
           <div>
             <h3>只有人能点的步骤</h3>
-            <p>第三方后台、CI secrets、一次性迁移这类 agent 点不了的步骤，做成交互式 bash wizard。</p>
+            <p>第三方后台、CI secrets、一次性迁移这类 agent 点不了的步骤，做成交互式 bash wizard。main@3e16bfa：在不支持暗色（dim）文本的 macOS 终端上，脚本不会再还没打印任何内容就退出。</p>
             <div class="tag-row"><span class="tag">wizard</span><span class="tag">人工操作</span></div>
           </div>
           <div class="cmd">
@@ -1008,12 +1008,24 @@
         <article class="card accent-green searchable" data-keywords="writing for agents skill AGENTS.md CLAUDE.md 文档 写作 可预测">
           <div>
             <h3>写给 agent 看的文档</h3>
-            <p>写或改 skills、<code>AGENTS.md</code> / <code>CLAUDE.md</code> 时用。强调正向表述、环境即真相，不要把配置再抄进文档。<code>$retro</code> 第一步也会先读它。</p>
+            <p>写或改 skills、<code>AGENTS.md</code> / <code>CLAUDE.md</code> 时用。强调正向表述、环境即真相，不要把配置再抄进文档。<code>$retro</code> 第一步也会先读它，但只拿它约束 steering 文件，复盘报告本身仍用可读散文。</p>
             <div class="tag-row"><span class="tag">writing-for-agents</span><span class="tag">文档</span></div>
           </div>
           <div class="cmd">
             <code>$writing-for-agents 帮我改这个文档</code>
             <button class="copy" type="button" data-copy="$writing-for-agents 帮我按 writing-for-agents 原则改这份给 agent 看的文档：">复制</button>
+          </div>
+        </article>
+
+        <article class="card accent-blue searchable" data-keywords="perfect-docs 文档站 docs site quick start learn guides reference 文档 审计 in-progress">
+          <div>
+            <h3>写或审计文档站</h3>
+            <p>in-progress（main@3e16bfa 新增，model-invoked）。对照一个库的文档站目标态，语言和文档工具不限：每种使用模式先在导航里放 Quick start（形态按 Guide，教概念不在这里，链到 Learn）；Learn / Guides / Reference 各管一类事实，一处为家、别处只链过去。Learn 按学习图顺序、问题先行教概念；Reference 手写、每个公开导出一条。CI 自动检查示例能否通过编译或类型检查、导出是否覆盖、交叉链接、链接能否解析，以及迁走的 URL 是否有重定向。完整程度只要求 Quick start、Learn 和 Reference；Guide 是额外的。</p>
+            <div class="tag-row"><span class="tag">perfect-docs</span><span class="tag">文档站</span><span class="tag">in-progress</span></div>
+          </div>
+          <div class="cmd">
+            <code>$perfect-docs 对照这份文档站</code>
+            <button class="copy" type="button" data-copy="$perfect-docs 请按 perfect-docs 的目标态对照或改写这份文档站：">复制</button>
           </div>
         </article>
 
@@ -1032,7 +1044,7 @@
         <article class="card accent-amber searchable" data-keywords="prototype 原型 UI 状态模型 设计 验证">
           <div>
             <h3>先做个原型验证</h3>
-            <p>用一个可分享的 HTML 文件回答设计问题。原型是 primary source：丢到 <code>prototype/&lt;name&gt;</code> 分支上，结论再写进 issue/ADR。</p>
+            <p>先判断问题属于逻辑/状态模型还是界面，并<strong>先读</strong>对应的 <code>LOGIC.md</code> 或 <code>UI.md</code>，不能只凭一行摘要开工。逻辑原型通常是可双击打开的单个 HTML；界面原型用项目任务运行器里的一条命令拉起来。原型是 primary source：丢到 throwaway 分支上，结论再写进 issue/ADR。</p>
             <div class="tag-row"><span class="tag">原型</span><span class="tag">探索</span></div>
           </div>
           <div class="cmd">
@@ -1081,7 +1093,7 @@
         <article class="card accent-green searchable" data-keywords="交接 handoff 总结 另一个 agent 继续 上下文">
           <div>
             <h3>把上下文交给下一轮</h3>
-            <p>把当前对话压缩成 handoff 文档，适合换线程或让另一个 agent 接着做。</p>
+            <p>把当前对话压缩成 handoff 文档，适合换线程或让另一个 agent 接着做。main@3e16bfa：文档开头写明撰写的日期和时间，并告诉下一轮：当时成立的主张可能已经过时，行动前先核对分支、PR 和 issue。</p>
             <div class="tag-row"><span class="tag">交接</span><span class="tag">总结</span></div>
           </div>
           <div class="cmd">
@@ -1167,7 +1179,7 @@
     <section>
       <div class="section-head">
         <h2>完整索引</h2>
-        <p>基于 upstream v1.3.2（含 main@255351f）整理的 39 个 skills（engineering 20 + productivity 7 + in-progress 8 + misc 4）。main@255351f 相对上一校对点 main@abeeaf9（release 仍为 v1.3.2）：<code>$chief-of-staff</code> 收成 delegate + remember——实际工作交给新开上下文的子 agent，自己留下会话问用户、把学到的写进带日期与提交引用的 wiki；转述先讲结果和要你拍板的事，不再固定行数；环境改进改成任务碰到摩擦后再向你提议，而不是每条消息的第一步；定时改为「明显会反复出现时再提议」。<code>$to-tickets</code> 的 Parent 改为可选，有父 issue 时先写标题再写编号。<code>$domain-modeling</code> 的术语定义提到其他术语时要加粗，并用句子说明关系。main@abeeaf9 相对 main@4ae2317（中间经过 main@5863806）：<code>$software-factory</code> 的 Task 旧版只写避免叫 job / workflow / action，新版说明那些是 CI 厂商工作流里把任务接上的接线，不是任务本身；Explore 旧版只分类（easy call / needs a human / not a bug），新版还会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；旧版用 <code>npx skills add</code> 会因 description 里未加引号的冒号被严格 YAML 解析器当成嵌套映射而跳过该 skill，新版已加引号可以装上。完整索引补上此前漏掉的 <code>$software-factory</code> 行。无新增 skill。main@4ae2317 相对上一校对点 main@5beb35b（release 仍为 v1.3.2）：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派全新 implementer；多个派子 agent 的 skill（code-review / research / wayfinder / grilling / improve-codebase-architecture / DESIGN-IT-TWICE / chief-of-staff）统一写明<strong>新开上下文、不 fork</strong>；<code>$setup-matt-pocock-skills</code> 补可达仓库、legacy CONTEXT.md 改名提示，以及 GitHub/GitLab tracker 模板（原生 blocking、关单评论、自有仓库、glab 链接查询等）。main@5beb35b 相对 main@49dd158：chief-of-staff 引入带日期与提交引用的 wiki。更早的 v1.3 / v1.2 变化见各条目。Claude Code 插件仍是 27 个 promoted skills；in-progress 与 misc 仍需单独安装（<code>npx skills@latest add mattpocock/skills --skill=&lt;name&gt;</code>）。日常优先用上面的主流程。</p>
+        <p>基于 upstream v1.3.2（含 main@3e16bfa）整理的 40 个 skills（engineering 20 + productivity 7 + in-progress 9 + misc 4）。main@3e16bfa 相对上一校对点 main@255351f（release 仍为 v1.3.2）：新增 in-progress 的 <code>$perfect-docs</code>。<code>$implement</code> 做完先提交再叫 <code>$code-review</code>，修复另开提交，并连同 ticket 的 spec 一起取回；旧版索引曾写成「review 后再提交」。<code>$code-review</code> 旧版只 diff 已提交的提交范围，新版也会审暂存、未暂存和新文件。<code>$implement-spec</code> 父会话把包括调试在内的动手活都交给子 agent；把 PR 标成 ready 之前会重写正文（不再留开稿占位），并评论审查报告。<code>$grilling</code> 旧版会在子 agent 还在探索时继续提问（以免堵住你），新版不再这样做，避免问题中途改口或一批接一批到来。<code>$handoff</code> 开头写明时间，并提醒主张可能过时。<code>$setup-matt-pocock-skills</code> 按有界上下文（而不是 JS workspace 文件）决定是否提供 <code>GLOSSARY-MAP.md</code>；GitLab 仓库用 <code>$pr</code> 写 MR；GitHub frontier 改为经 API 读地图子 issue（旧的 <code>gh issue list</code> 无法按地图限定，且停在 30 条）；结束时不再列举哪些 skill 会读配置。<code>$prototype</code> 动手前必须读分支文件；<code>$wayfinder</code> 的原型票改走该技能。<code>$domain-modeling</code> 在代码改走时写新 ADR、删旧 ADR，并去掉会过时的 Status 字段；它和 setup 都链到 Fowler 的有界上下文说明。<code>$improve-codebase-architecture</code> 追问循环一开始就加载 domain-modeling。<code>$retro</code> 把风格指南范围限定在 steering 文件。<code>$wizard</code> 在不支持 dim 文本的 macOS 终端上不再尚未打印就退出。<code>$teach</code> 删掉了没有任何链接指向的 <code>GLOSSARY-FORMAT.md</code>。main@255351f 相对上一校对点 main@abeeaf9（release 仍为 v1.3.2）：<code>$chief-of-staff</code> 收成 delegate + remember——实际工作交给新开上下文的子 agent，自己留下会话问用户、把学到的写进带日期与提交引用的 wiki；转述先讲结果和要你拍板的事，不再固定行数；环境改进改成任务碰到摩擦后再向你提议，而不是每条消息的第一步；定时改为「明显会反复出现时再提议」。<code>$to-tickets</code> 的 Parent 改为可选，有父 issue 时先写标题再写编号。<code>$domain-modeling</code> 的术语定义提到其他术语时要加粗，并用句子说明关系。main@abeeaf9 相对 main@4ae2317（中间经过 main@5863806）：<code>$software-factory</code> 的 Task 旧版只写避免叫 job / workflow / action，新版说明那些是 CI 厂商工作流里把任务接上的接线，不是任务本身；Explore 旧版只分类（easy call / needs a human / not a bug），新版还会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push；旧版用 <code>npx skills add</code> 会因 description 里未加引号的冒号被严格 YAML 解析器当成嵌套映射而跳过该 skill，新版已加引号可以装上。完整索引补上此前漏掉的 <code>$software-factory</code> 行。无新增 skill。main@4ae2317 相对上一校对点 main@5beb35b（release 仍为 v1.3.2）：新增 in-progress 的 <code>$software-factory</code> 术语表；<code>$chief-of-staff</code> 优先复用共享 wiki，并把 retro / implement-spec 写成 procedures；<code>$implement-spec</code> 每个 ticket 派全新 implementer；多个派子 agent 的 skill（code-review / research / wayfinder / grilling / improve-codebase-architecture / DESIGN-IT-TWICE / chief-of-staff）统一写明<strong>新开上下文、不 fork</strong>；<code>$setup-matt-pocock-skills</code> 补可达仓库、legacy CONTEXT.md 改名提示，以及 GitHub/GitLab tracker 模板（原生 blocking、关单评论、自有仓库、glab 链接查询等）。main@5beb35b 相对 main@49dd158：chief-of-staff 引入带日期与提交引用的 wiki。更早的 v1.3 / v1.2 变化见各条目。Claude Code 插件仍是 27 个 promoted skills；in-progress 与 misc 仍需单独安装（<code>npx skills@latest add mattpocock/skills --skill=&lt;name&gt;</code>）。日常优先用上面的主流程。</p>
       </div>
       <div class="table-wrap" tabindex="0" aria-label="完整 Skills 索引，可横向滚动">
       <table class="reference-table">
@@ -1181,7 +1193,7 @@
         <tbody>
           <tr class="searchable" data-keywords="setup 初始化 配置 issue tracker labels domain docs glossary">
             <td>$setup-matt-pocock-skills</td>
-            <td>每个项目第一次使用这套工程 skills 前。User-invoked。配置 tracker、labels，以及 <code>GLOSSARY.md</code>（多上下文用 <code>GLOSSARY-MAP.md</code>）和 ADR 的位置。main@49dd158 起，在 GitHub / GitLab 上跑完 triage 配置段后会把 tracker 里缺的 label 自动建出来（<code>gh label create</code> / <code>glab label create</code>）；GitHub 列外部 PR 改走 REST pulls 接口，GitLab 列表改用 <code>-O json</code>。main@4ae2317：探测到 legacy <code>CONTEXT.md</code> / <code>CONTEXT-MAP.md</code> 时主动提议 <code>git mv</code> 并改写 <code>docs/agents/domain.md</code>；选 GitHub/GitLab 但 remote 不可达时，先要仓库 URL 并接线（必要时 <code>git init</code> + <code>remote add</code>），直到 <code>gh/glab repo view</code> 能打出项目；GitHub 模板补原生 blocking / 统计 open blockers、关单先评论再 close、只往用户自有仓库提单（勿误提进 <code>mattpocock/skills</code>）；GitLab 模板补 child 与 map 的 relates_to 链接，以及按 map links 查 frontier。</td>
+            <td>每个项目第一次使用这套工程 skills 前。User-invoked。配置 tracker、labels，以及 <code>GLOSSARY.md</code>（多上下文用 <code>GLOSSARY-MAP.md</code>）和 ADR 的位置。main@49dd158 起，在 GitHub / GitLab 上跑完 triage 配置段后会把 tracker 里缺的 label 自动建出来（<code>gh label create</code> / <code>glab label create</code>）；GitHub 列外部 PR 改走 REST pulls 接口，GitLab 列表改用 <code>-O json</code>。main@4ae2317：探测到 legacy <code>CONTEXT.md</code> / <code>CONTEXT-MAP.md</code> 时主动提议 <code>git mv</code> 并改写 <code>docs/agents/domain.md</code>；选 GitHub/GitLab 但 remote 不可达时，先要仓库 URL 并接线（必要时 <code>git init</code> + <code>remote add</code>），直到 <code>gh/glab repo view</code> 能打出项目；GitHub 模板补原生 blocking / 统计 open blockers、关单先评论再 close、只往用户自有仓库提单（勿误提进 <code>mattpocock/skills</code>）；GitLab 模板补 child 与 map 的 relates_to 链接，以及按 map links 查 frontier。main@3e16bfa：Section C 只在探索发现多个有界上下文时才提供 <code>GLOSSARY-MAP.md</code>（旧版看 JavaScript workspace 文件）；有界上下文链到 Fowler 的说明。GitLab 仓库在 issue-tracker 摘要末尾写明用 <code>$pr</code> 写 MR 正文。GitHub frontier 查询改为经 API 读地图的子 issue，不再用 <code>gh issue list</code>（它无法按地图限定，且停在 30 条）。结束时不再列举哪些 skill 会读这些配置文件，以免 agent 猜名单。</td>
             <td>配置 issue tracker、triage labels、domain docs。</td>
           </tr>
           <tr class="searchable" data-keywords="ask matt router 选择 skill implement-spec pr retro">
@@ -1196,7 +1208,7 @@
           </tr>
           <tr class="searchable" data-keywords="wayfinder decision mapping idea investigation tickets plan research greenfield huge feature">
             <td>$wayfinder</td>
-            <td>规划超过单轮上下文的大工作。产出 decision tickets，清完后走 $to-spec。main@49dd158 起：map 和 tickets 只带 <code>wayfinder:&lt;type&gt;</code> 标签，不再带 <code>ready-for-agent</code> 这类 triage 标签（它们是决策，不是实现工作）；第二遍连线时用真实 id 写交叉引用（占位 <code>#&lt;n&gt;</code> 会自动链到无关 issue）；处理 ticket 时按它的 <code>wayfinder:&lt;type&gt;</code> 标签判断类型；research 子 agent 推送 <code>research/&lt;name&gt;</code> 分支但不开 PR，因为永不合并。main@4ae2317：每个 research 子 agent <strong>新开上下文</strong>。</td>
+            <td>规划超过单轮上下文的大工作。产出 decision tickets，清完后走 $to-spec。main@3e16bfa：原型类 ticket 调用 <code>$prototype</code>，按它的分支文件动手，而不是只凭 wayfinder 自己的摘要。main@49dd158 起：map 和 tickets 只带 <code>wayfinder:&lt;type&gt;</code> 标签，不再带 <code>ready-for-agent</code> 这类 triage 标签（它们是决策，不是实现工作）；第二遍连线时用真实 id 写交叉引用（占位 <code>#&lt;n&gt;</code> 会自动链到无关 issue）；处理 ticket 时按它的 <code>wayfinder:&lt;type&gt;</code> 标签判断类型；research 子 agent 推送 <code>research/&lt;name&gt;</code> 分支但不开 PR，因为永不合并。main@4ae2317：每个 research 子 agent <strong>新开上下文</strong>。</td>
             <td>把这个目标做成 wayfinder map。</td>
           </tr>
           <tr class="searchable" data-keywords="grill docs 需求 设计 glossary adr">
@@ -1206,7 +1218,7 @@
           </tr>
           <tr class="searchable" data-keywords="grilling interview plan design stress test frontier round">
             <td>$grilling</td>
-            <td>底层追问循环。按 frontier 分轮提问，连续问题之间用分隔线隔开；事实交给环境，决策留给人。main@49dd158 起每个问题要措辞成「回答 yes 就是接受推荐答案」。main@4ae2317：查事实的子 agent <strong>新开上下文</strong>。</td>
+            <td>底层追问循环。按 frontier 分轮提问，连续问题之间用分隔线隔开；事实交给环境，决策留给人。main@49dd158 起每个问题要措辞成「回答 yes 就是接受推荐答案」。main@4ae2317：查事实的子 agent <strong>新开上下文</strong>。main@3e16bfa：不再在子 agent 还在探索时继续向你提问——那些提早问出的问题可能中途改口，或在你作答时又来一批。</td>
             <td>请按 frontier 分轮追问。</td>
           </tr>
           <tr class="searchable" data-keywords="grill me 非代码 计划 设计">
@@ -1226,7 +1238,7 @@
           </tr>
           <tr class="searchable" data-keywords="architecture improve codebase 架构 复杂度 yagni">
             <td>$improve-codebase-architecture</td>
-            <td>扫描正在改的区域，找 deepening 机会，再选一个深入讨论。main@4ae2317：探索子 agent <strong>新开上下文</strong>；DESIGN-IT-TWICE 的并行设计子 agent 同样各自新开上下文。</td>
+            <td>扫描正在改的区域，找 deepening 机会，再选一个深入讨论。main@4ae2317：探索子 agent <strong>新开上下文</strong>；DESIGN-IT-TWICE 的并行设计子 agent 同样各自新开上下文。main@3e16bfa：进入追问循环时一开始就加载 <code>$domain-modeling</code>，好判断何时值得写 ADR。</td>
             <td>扫描这个项目，找出最值得改进的点。</td>
           </tr>
           <tr class="searchable" data-keywords="codebase design deep module 模块 边界 接口 design it twice">
@@ -1236,12 +1248,12 @@
           </tr>
           <tr class="searchable" data-keywords="domain modeling glossary ubiquitous language adr 术语 加粗 关系 定义">
             <td>$domain-modeling</td>
-            <td>讨论代码库术语、直接写或改 <code>GLOSSARY.md</code>、记录或修改 ADR 时触发。吸收了原 $ubiquitous-language。main@255351f：定义里提到另一个术语表词时写成加粗（如 <code>**Order**</code>），并用周围的句子说明两者怎么关联，而不是只并排列出孤立定义。</td>
+            <td>讨论代码库术语、直接写或改 <code>GLOSSARY.md</code>、记录或修改 ADR 时触发。吸收了原 $ubiquitous-language。main@255351f：定义里提到另一个术语表词时写成加粗（如 <code>**Order**</code>），并用周围的句子说明两者怎么关联，而不是只并排列出孤立定义。main@3e16bfa：代码是应用现在做什么的真相来源；代码已经改走时，为新决定写一份新 ADR，在 Considered Options 写明丢掉的旧做法，并删除旧 ADR（Git 里还在）。可选的 Status 字段已去掉。技能和 setup 都链到 Fowler 对有界上下文的说明。</td>
             <td>帮我梳理这个领域概念并更新文档。</td>
           </tr>
           <tr class="searchable" data-keywords="prototype throwaway UI state model 原型 html primary source">
             <td>$prototype</td>
-            <td>用单个可分享 HTML 验证设计问题，并作为 primary source 留在 throwaway 分支。</td>
+            <td>验证设计问题：动手前先读 <code>LOGIC.md</code>（逻辑/状态）或 <code>UI.md</code>（界面），不能只凭一行摘要开工。逻辑原型通常是单个可分享 HTML，界面原型用项目任务运行器里的一条命令启动；完成后作为 primary source 留在 throwaway 分支。main@3e16bfa 起强制先读分支文件。</td>
             <td>我想验证这个交互或状态模型……</td>
           </tr>
           <tr class="searchable" data-keywords="to spec to-prd 产品需求 prd spec 整理">
@@ -1266,17 +1278,17 @@
           </tr>
           <tr class="searchable" data-keywords="implement 实现 spec issue tickets tdd code-review 逐个">
             <td>$implement</td>
-            <td>已经有 spec 或 tickets，逐个推进。在约定 seam 上跑 $tdd，完成后 $code-review 再提交；ticket 之间清上下文。main@49dd158 起：你传 ticket 引用时，先从 tracker 取下来并复述标题（引用含糊就问）；调用 $tdd / $code-review 改为明确要求通过 Skill 工具调用，而不是写 <code>/tdd</code>、<code>/code-review</code> 斜杠。</td>
+            <td>已经有 spec 或 tickets，逐个推进。在约定 seam 上跑 $tdd，做完先提交，再叫 $code-review，审查修复另开一次提交；ticket 之间清上下文。main@49dd158 起：你传 ticket 引用时，先从 tracker 取下来并复述标题（引用含糊就问）；调用 $tdd / $code-review 改为明确要求通过 Skill 工具调用，而不是写 <code>/tdd</code>、<code>/code-review</code> 斜杠。main@3e16bfa：取 ticket 时连同它的 spec 一起取回，以便看见 <code>$to-spec</code> 里约好的测试缝；提交与 review 的顺序从「review 后再提交」改为「先提交再 review」。</td>
             <td>请实现这个 spec 或 ticket。</td>
           </tr>
           <tr class="searchable" data-keywords="implement-spec 实现 spec tickets worktree 并发 task graph frontier integration branch merger subagent">
             <td>$implement-spec</td>
-            <td>Engineering，user-invoked（v1.3 转正）。按 task graph 对 frontier 并发派 implementer 子 agent（各自 worktree + <code>$tdd</code>，完成前并入 integration 最新提交），merger 子 agent 合入一条 integration 分支，最后一次 <code>$code-review</code>。默认不开 PR；tracker 靠 PR 关单或你要求时，第一次合并后开 draft PR。main@4ae2317：<strong>每个 ticket 一个全新上下文的 implementer</strong>（不要 fork）；review 修复也用一个新的 implementer。</td>
+            <td>Engineering，user-invoked（v1.3 转正）。按 task graph 对 frontier 并发派 implementer 子 agent（各自 worktree + <code>$tdd</code>，完成前并入 integration 最新提交），merger 子 agent 合入一条 integration 分支，最后一次 <code>$code-review</code>。默认不开 PR；tracker 靠 PR 关单或你要求时，第一次合并后开 draft PR。main@4ae2317：<strong>每个 ticket 一个全新上下文的 implementer</strong>（不要 fork）；review 修复也用一个新的 implementer。main@3e16bfa：父会话把包括调试在内的动手活都交给子 agent，好让自己的上下文撑完整份 spec；若已开 draft PR，标成 ready 之前会重写正文（不再留开稿占位，保留关单引用），并把 code-review 报告评论在 PR 上。</td>
             <td>请把这份 spec 实现到一条 integration 分支上。</td>
           </tr>
           <tr class="searchable" data-keywords="review branch pr diff standards spec code review fowler smells">
             <td>$code-review</td>
-            <td>从固定点审查 diff：Standards 与 Spec 两条线并行。Standards 含 Fowler smell baseline。main@49dd158 起：Standards 要搜索仓库里<strong>所有</strong>写代码规范的文件（有 <code>CODING_STANDARDS.md</code> / <code>CONTRIBUTING.md</code> 就必须列入）；两条 sub-agent 调用要同时在前台发出并汇总返回的报告；tracker 说明不再硬编码 <code>docs/agents/issue-tracker.md</code>，没提供就让你跑 setup。main@4ae2317：每条 sub-agent <strong>新开上下文</strong>。</td>
+            <td>从固定点审查 diff：Standards 与 Spec 两条线并行。Standards 含 Fowler smell baseline。main@49dd158 起：Standards 要搜索仓库里<strong>所有</strong>写代码规范的文件（有 <code>CODING_STANDARDS.md</code> / <code>CONTRIBUTING.md</code> 就必须列入）；两条 sub-agent 调用要同时在前台发出并汇总返回的报告；tracker 说明不再硬编码 <code>docs/agents/issue-tracker.md</code>，没提供就让你跑 setup。main@4ae2317：每条 sub-agent <strong>新开上下文</strong>。main@3e16bfa：diff 是 <code>git diff --merge-base &lt;固定点&gt;</code> 再加上未跟踪文件，因此也会审暂存、未暂存和新文件；可用于 work-in-progress，不必先全部提交。</td>
             <td>请 review 从 main 到当前 HEAD 的改动。</td>
           </tr>
           <tr class="searchable" data-keywords="pr pull request body summary evidence merge danger blast radius one-way two-way door screenshot show-me format reference model-invoked">
@@ -1286,7 +1298,7 @@
           </tr>
           <tr class="searchable" data-keywords="retro retrospective 复盘 session environment steering AGENTS.md coding standards deterministic checks mechanical judgement guardrail automated checks linter pre-commit CI tool economy no-ops information access">
             <td>$retro</td>
-            <td>Engineering，user-invoked（v1.3 转正，主流程最后一步）。对编码会话做 retrospective，按严重程度给环境改进候选：先读仓库已有 checks；无 guardrail 本身是 finding；机械 standards 落成 deterministic check，judgement calls 才进 <code>CODING_STANDARDS.md</code>。</td>
+            <td>Engineering，user-invoked（v1.3 转正，主流程最后一步）。对编码会话做 retrospective，按严重程度给环境改进候选：先读仓库已有 checks；无 guardrail 本身是 finding；机械 standards 落成 deterministic check，judgement calls 才进 <code>CODING_STANDARDS.md</code>。main@3e16bfa：<code>$writing-for-agents</code> 风格指南只约束 steering 文件，给你看的报告仍用可读散文。</td>
             <td>请复盘刚才这轮会话；机械问题优先落成 deterministic checks。</td>
           </tr>
           <tr class="searchable" data-keywords="research primary sources official docs source code specs background agent cited markdown">
@@ -1296,7 +1308,7 @@
           </tr>
           <tr class="searchable" data-keywords="wizard bash manual procedure env github secrets setup dashboard">
             <td>$wizard</td>
-            <td>把只有人类能完成的步骤做成交互式 bash wizard。Model-invoked。main@49dd158 起模板更稳：<code>ask</code> 用 Readline 编辑并在 EOF 时失败；<code>.env</code> 值用单引号写入并能读回旧值（新建文件权限 0600，经 symlink 写、保留原权限）；开浏览器失败时给出手动链接；整段步骤包进 <code>run_wizard</code>，bash 会先解析完整个文件，运行中改文件不会弄坏脚本。</td>
+            <td>把只有人类能完成的步骤做成交互式 bash wizard。Model-invoked。main@3e16bfa：在不支持 dim 文本的 macOS 终端上，脚本不会再还没打印任何内容就退出。main@49dd158 起模板更稳：<code>ask</code> 用 Readline 编辑并在 EOF 时失败；<code>.env</code> 值用单引号写入并能读回旧值（新建文件权限 0600，经 symlink 写、保留原权限）；开浏览器失败时给出手动链接；整段步骤包进 <code>run_wizard</code>，bash 会先解析完整个文件，运行中改文件不会弄坏脚本。</td>
             <td>帮我生成一个配置 X 的 wizard。</td>
           </tr>
           <tr class="searchable" data-keywords="git guardrails claude code hooks block push reset clean">
@@ -1331,7 +1343,7 @@
           </tr>
           <tr class="searchable" data-keywords="handoff 交接 上下文 总结 another agent">
             <td>$handoff</td>
-            <td>上下文需要搬走时用：新 harness、新目录、同事、或中途分叉。同一会话内优先 /compact。文件存到系统临时目录（<code>$TMPDIR</code>，否则 <code>/tmp</code>；Windows 为 <code>%TEMP%</code>），不放当前 workspace（main@49dd158 起写明解析顺序）。</td>
+            <td>上下文需要搬走时用：新 harness、新目录、同事、或中途分叉。同一会话内优先 /compact。文件存到系统临时目录（<code>$TMPDIR</code>，否则 <code>/tmp</code>；Windows 为 <code>%TEMP%</code>），不放当前 workspace（main@49dd158 起写明解析顺序）。main@3e16bfa：文档开头写明撰写的日期和时间，并告诉下一轮 agent：当时成立的主张可能已经过时，行动前先核对分支、PR 和 issue。</td>
             <td>下一轮要继续……请写 handoff。</td>
           </tr>
           <tr class="searchable" data-keywords="chief of staff 幕僚长 长期目标 subagent 子 agent 定时 strategic in-progress wiki index ingest lint 日期 提交 delegate remember 委托 摩擦 转述">
@@ -1344,6 +1356,11 @@
             <td>in-progress（main@4ae2317 新增，user-invoked）。设计「由 agent 把 tickets / PR / 定时任务变成合并后的代码并部署」的系统时，统一用 Task / Trigger / Run / Runner 以及 Ticket tracker、Ticket source、Git host、Orchestrator、Observability platform 这些术语。main@5863806：Task 不要叫 job / workflow / action——那些是 CI 厂商把任务接上的接线，不是任务本身；Explore 会对照代码库核验并尽可能复现 ticket 主张，把发现留在 ticket 上给 implementer，并且从不 push。main@abeeaf9：frontmatter description 已加引号，<code>npx skills add</code> 可正常安装（此前会被严格 YAML 解析器跳过）。需单独安装。可与 grilling 同开。</td>
             <td>我想设计一套 software factory，请用统一术语帮我白板。</td>
           </tr>
+          <tr class="searchable" data-keywords="perfect-docs 文档站 docs site quick start learn guides reference 审计 in-progress">
+            <td>$perfect-docs</td>
+            <td>in-progress（main@3e16bfa 新增，model-invoked，需单独安装）。对照库文档站的目标态，语言和工具不限：每种使用模式先在导航里放 Quick start（形态按 Guide）；Learn / Guides / Reference 各管一类事实，一处为家。Learn 按学习图顺序、问题先行教概念；Reference 手写、每个公开导出一条。CI 检查示例、导出覆盖、交叉链接、链接解析和重定向。完整程度只要求 Quick start、Learn 和 Reference。</td>
+            <td>请按 perfect-docs 的目标态对照或改写这份文档站。</td>
+          </tr>
           <tr class="searchable" data-keywords="claude handoff 交接 claude code context summary background in-progress">
             <td>$claude-handoff</td>
             <td>in-progress。把当前对话交给一个后台新 agent（<code>claude --bg</code>）立即接着做。main@49dd158 起先把摘要存成系统临时目录里的文件，再用 <code>claude --bg --name "…" -- "$(cat &lt;文件&gt;)"</code> 启动，避免摘要里的反引号或 <code>$</code> 被 shell 展开。</td>
@@ -1351,7 +1368,7 @@
           </tr>
           <tr class="searchable" data-keywords="teach learn concept stateful workspace">
             <td>$teach</td>
-            <td>让 agent 在当前 workspace 里持续教你一个概念或技能。main@49dd158 起：<code>./lessons/</code> 等 workspace 路径从你运行 <code>/teach</code> 的目录解析，只有 <code>*-FORMAT.md</code> 链接从 skill 目录解析；测验正确答案的位置要在各题之间变化，不再给格式或顺序上的线索。</td>
+            <td>让 agent 在当前 workspace 里持续教你一个概念或技能。main@3e16bfa：删掉了 skill 目录里没有任何链接指向的 <code>GLOSSARY-FORMAT.md</code>。main@49dd158 起：<code>./lessons/</code> 等 workspace 路径从你运行 <code>/teach</code> 的目录解析，只有 <code>*-FORMAT.md</code> 链接从 skill 目录解析；测验正确答案的位置要在各题之间变化，不再给格式或顺序上的线索。</td>
             <td>教我……</td>
           </tr>
           <tr class="searchable" data-keywords="writing for agents skill authoring predictable AGENTS.md CLAUDE.md">
@@ -1387,7 +1404,7 @@
     </section>
 
     <footer class="page-footer">
-      <p>非官方中文速查，依据 <a href="https://github.com/mattpocock/skills/releases/tag/v1.3.2" target="_blank" rel="noreferrer">mattpocock/skills v1.3.2</a> 整理，并于 2026-11-30 校对（v1.3.2 含 <a href="https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777" target="_blank" rel="noreferrer">main@255351f</a>：<code>$chief-of-staff</code> 收成委托 + 记住，转述先讲结果，环境改进改到摩擦之后再提议；<code>$to-tickets</code> Parent 可选且先写标题；<code>$domain-modeling</code> 定义里加粗关联术语。此前 <a href="https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823" target="_blank" rel="noreferrer">main@abeeaf9</a>：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action（那些是 CI 接线）；Explore 对照代码库核验并尽可能复现 ticket 主张，把发现留给 implementer，从不 push；description 已加引号，<code>npx skills add</code> 可正常安装。更早的 main@4ae2317：新增 <code>$software-factory</code>；<code>$chief-of-staff</code> 共享 wiki 优先并挂 retro / implement-spec procedures；<code>$implement-spec</code> 每票新 implementer；派子 agent 统一新开上下文；<code>$setup-matt-pocock-skills</code> 可达仓库与 tracker 模板修补。更早的 main@5beb35b / v1.3 变化见上）；Codex 的通用 Skill 调用机制以 <a href="https://learn.chatgpt.com/docs/build-skills" target="_blank" rel="noreferrer">OpenAI 文档</a> 为准。内容为静态快照，更新时会在源项目校对后手动同步。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
+      <p>非官方中文速查，依据 <a href="https://github.com/mattpocock/skills/releases/tag/v1.3.2" target="_blank" rel="noreferrer">mattpocock/skills v1.3.2</a> 整理，并于 2026-12-07 校对（v1.3.2 含 <a href="https://github.com/mattpocock/skills/commit/3e16bfae7f8810fc16e49adce5e7fe0773c79762" target="_blank" rel="noreferrer">main@3e16bfa</a>：新增 <code>$perfect-docs</code>；<code>$implement</code> 先提交再 review 并取回 spec；<code>$code-review</code> 也审未提交改动；<code>$implement-spec</code> 父会话把调试也交给子 agent，ready 前重写 PR 并评论审查报告；<code>$grilling</code> 不再在探索中途提问；<code>$handoff</code> 标注时间并提醒主张可能过时；setup / prototype / wayfinder / domain-modeling / architecture / retro / wizard 的行为差异见上。此前 <a href="https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777" target="_blank" rel="noreferrer">main@255351f</a>：<code>$chief-of-staff</code> 收成委托 + 记住，转述先讲结果，环境改进改到摩擦之后再提议；<code>$to-tickets</code> Parent 可选且先写标题；<code>$domain-modeling</code> 定义里加粗关联术语。此前 <a href="https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823" target="_blank" rel="noreferrer">main@abeeaf9</a>：<code>$software-factory</code> 的 Task 不要叫 job / workflow / action（那些是 CI 接线）；Explore 对照代码库核验并尽可能复现 ticket 主张，把发现留给 implementer，从不 push；description 已加引号，<code>npx skills add</code> 可正常安装。更早的 main@4ae2317：新增 <code>$software-factory</code>；<code>$chief-of-staff</code> 共享 wiki 优先并挂 retro / implement-spec procedures；<code>$implement-spec</code> 每票新 implementer；派子 agent 统一新开上下文；<code>$setup-matt-pocock-skills</code> 可达仓库与 tracker 模板修补。更早的 main@5beb35b / v1.3 变化见上）；Codex 的通用 Skill 调用机制以 <a href="https://learn.chatgpt.com/docs/build-skills" target="_blank" rel="noreferrer">OpenAI 文档</a> 为准。内容为静态快照，更新时会在源项目校对后手动同步。本站使用 GA4 做匿名访问与功能使用统计，不收集搜索词、复制内容或个人输入。</p>
       <span class="footer-mark">TOOLS / CHEATSHEETS</span>
     </footer>
   </main>

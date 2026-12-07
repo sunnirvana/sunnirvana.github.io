@@ -195,7 +195,7 @@
           <span>
             <span class="card-type">CheatSheet · Codex / Claude Code</span>
             <h3>Matt Pocock Skills</h3>
-            <span class="card-description">按项目场景查找 Skill；含工作流、命令示例与可复制提示词。基于 v1.3.2（main@255351f）。$chief-of-staff 收成委托子 agent + 把学到的记进 wiki，环境改进改到摩擦后再提议；$to-tickets 的 Parent 改为可选并先写父 issue 标题；$domain-modeling 定义里加粗关联术语。仍含 $software-factory 术语表、共享 wiki 优先、派子 agent 一律新开上下文。</span>
+            <span class="card-description">按项目场景查找 Skill；含工作流、命令示例与可复制提示词。基于 v1.3.2（main@3e16bfa）。新增 in-progress 的 $perfect-docs（文档站目标态：各使用模式先放 Quick start，Learn / Guides / Reference 各管一类事实）。$implement 做完先提交再 code-review，并连同 ticket 的 spec 一起取回；$code-review 也会审未提交改动。$implement-spec 父会话把包括调试在内的动手活都交给子 agent，ready 前重写 PR 正文并评论审查报告。$grilling 不再在子 agent 探索时继续提问；$handoff 开头写明时间并提醒主张可能过时。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
@@ -204,7 +204,7 @@
           <span>
             <span class="card-type">CheatSheet · Hermes Agent</span>
             <h3>Hermes Agent</h3>
-            <span class="card-description">安装、CLI、slash、记忆与 gateway；钉在 v0.23.5（经 v0.23.4；patch，完整说明留给 v0.24.0）。0.23.4：hermes gateway migrate --backends 把旧 dashboard/serve 迁到 gateway，hermes plugins config，无 TTY 也可设 dashboard 密码。0.23.5：OSC 7577 程序恢复，空闲 gateway 会话后台压缩，read_file 负偏移/列目录。v0.23.0「The Hearth」与 0.23.1–0.23.3 要点仍在页内；安装器桌面仍无新包。升级须知含 browser_exec、mcp-serve、Electron 44。</span>
+            <span class="card-description">安装、CLI、slash、记忆与 gateway；钉在 v0.23.6（经 v0.23.4 / v0.23.5；patch，完整说明留给 v0.24.0）。0.23.6：飞书 / Lark、QQ Bot、钉钉、微信改为插件（已在用的会自动装；飞书默认装上、配好才干活）；ByteRover 与 RetainDB 记忆源已移除。发布说明还点名 Desktop / Web 的 cron Inbox、/loop --forever 与 --later、逐聊 /mute、状态栏与 /usage 显示提示缓存冷热。安装器桌面仍无新包。升级须知含 browser_exec、mcp-serve、Electron 44。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>

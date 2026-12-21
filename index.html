@@ -195,7 +195,7 @@
           <span>
             <span class="card-type">CheatSheet · Codex / Claude Code</span>
             <h3>Matt Pocock Skills</h3>
-            <span class="card-description">按项目场景查找 Skill；含工作流、命令示例与可复制提示词。基于 v1.3.2（main@dc4eb4d）。$setup-matt-pocock-skills 只在旧 CONTEXT.md 确为领域术语表时才提议改名，CLAUDE.md / AGENTS.md 是符号链接时改它指向的文件；wayfinder 把已解决的决定写到地图的「Decisions so far」标题下。$grilling 要等每个事实都查过才算完成；$tdd 新增 mock drift 反模式；$ask-matt 改为三条 on-ramp。Claude Code 里与内置 skill 重名时推荐 disableBundledSkills；README 补了把单个 skill 钉在某个提交安装的方法。上一校对点 main@3e16bfa 新增的 $perfect-docs 等内容保留。</span>
+            <span class="card-description">按项目场景查找 Skill；含工作流、命令示例与可复制提示词。基于 v1.3.2（main@6634aff），共 39 个 skills。misc 的 $setup-pre-commit 已删除（没有替代）；in-progress 的 $chief-of-staff 改名 $ea；$setup-matt-pocock-skills 不再要求经符号链接写入（可能改到仓库外），GitLab 模板给 MR 写评论改用 glab mr note create。wayfinder 的 research 票总是阻塞一张讨论其发现的 grilling 票，Not yet specified 清空前地图不算完成；$implement 让 $code-review 审查本会话的全部提交；$code-review 去掉子 agent 报告 400 词上限；$teach 只引用本次会话打开过的 URL；$wizard 不再用空值覆盖读不懂的 .env 值。上一校对点 main@dc4eb4d 的 setup 改名条件、Decisions so far、mock drift 等内容保留。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
@@ -204,7 +204,7 @@
           <span>
             <span class="card-type">CheatSheet · Hermes Agent</span>
             <h3>Hermes Agent</h3>
-            <span class="card-description">安装、CLI、slash、记忆与 gateway；钉在 v1.0.3（经 v1.0.0「The Olympus Release」）。1.0：Desktop 与 Webapp 默认新布局；Hermes Cloud 机器登录后自动出现；远程 agent 经许可可操作你的电脑；新安装登录时后台启动；频道热接入、重启等空闲；提示缓存自动保温；子 agent 可续跑且默认不限步；/mcp 统一管理 MCP；群聊跨机器；定时任务结果进 Inbox；setup 只问一个问题。升级须知：旧 X-Webhook-Signature 一律 401，改用 V2 + 时间戳；/reload mcp、/reload skills 新拼写，/heartbeat 并入 /loop。ByteRover / RetainDB 移到 Hermes Labs 插件（非移除）。v1.0.3：Windows Store 式应用从 v1.0.0–v1.0.2 更新失败时先结束 gateway。</span>
+            <span class="card-description">安装、CLI、slash、记忆与 gateway；钉在 v1.0.8（经 v1.0.0「The Olympus Release」与 v1.0.1–v1.0.7）。1.0：Desktop 与 Webapp 默认新布局；Hermes Cloud 机器登录后自动出现；远程 agent 经许可可操作你的电脑；新安装登录时后台启动；频道热接入、重启等空闲；提示缓存自动保温；子 agent 可续跑且默认不限步；/mcp 统一管理 MCP；群聊跨机器；定时任务结果进 Inbox；setup 只问一个问题。升级须知：旧 X-Webhook-Signature 一律 401，改用 V2 + 时间戳；/reload mcp、/reload skills 新拼写，/heartbeat 并入 /loop。ByteRover / RetainDB 移到 Hermes Labs 插件（非移除）。v1.0.3：Windows Store 式应用从 v1.0.0–v1.0.2 更新失败时先结束 gateway。v1.0.4–v1.0.8 为 patch（完整说明留给 v1.1.0）：v1.0.4 起 Windows 桌面更新后自己重新打开；v1.0.5 新增 hermes machines；v1.0.6 修复 Hermes Cloud 手机推送断开；v1.0.8 可跨 agent 共享项目、定时任务错开启动、webhook 合并事件、shell hook 唤醒空闲会话。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>

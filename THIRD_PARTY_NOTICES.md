@@ -4,8 +4,8 @@
 
 The content in `cheatsheets/matt-pocock-skills/` is an unofficial Simplified
 Chinese cheatsheet derived from the public [mattpocock/skills][skills] project,
-using its [v1.3.2 release][skills-release] as a baseline and [main@dc4eb4d][skills-commit]
-as the most recently checked content revision (2026-12-14). It is not an official Codex,
+using its [v1.3.2 release][skills-release] as a baseline and [main@6634aff][skills-commit]
+as the most recently checked content revision (2026-12-21). It is not an official Codex,
 Claude Code, or Matt Pocock publication.
 
 `mattpocock/skills` is licensed under the MIT License:
@@ -32,14 +32,14 @@ Claude Code, or Matt Pocock publication.
 
 [skills]: https://github.com/mattpocock/skills
 [skills-release]: https://github.com/mattpocock/skills/releases/tag/v1.3.2
-[skills-commit]: https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf
+[skills-commit]: https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb
 
 ## Hermes Agent
 
 The content in `cheatsheets/hermes-agent/` is an unofficial Simplified Chinese
 cheatsheet derived from the public [NousResearch/hermes-agent][hermes] project
 and its [official documentation][hermes-docs], using the
-[v1.0.3 release][hermes-release] as a baseline (checked 2026-12-14). It is not an official Nous Research publication.
+[v1.0.8 release][hermes-release] as a baseline (checked 2026-12-21). It is not an official Nous Research publication.
 
 `hermes-agent` is licensed under the MIT License:
 
@@ -65,7 +65,7 @@ and its [official documentation][hermes-docs], using the
 
 [hermes]: https://github.com/NousResearch/hermes-agent
 [hermes-docs]: https://hermes-agent.nousresearch.com/docs/
-[hermes-release]: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3
+[hermes-release]: https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8
 
 ## Trellis
 

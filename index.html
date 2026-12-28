@@ -195,7 +195,7 @@
           <span>
             <span class="card-type">CheatSheet · Codex / Claude Code</span>
             <h3>Matt Pocock Skills</h3>
-            <span class="card-description">按项目场景查找 Skill；含工作流、命令示例与可复制提示词。基于 v1.3.2（main@6634aff），共 39 个 skills。misc 的 $setup-pre-commit 已删除（没有替代）；in-progress 的 $chief-of-staff 改名 $ea；$setup-matt-pocock-skills 不再要求经符号链接写入（可能改到仓库外），GitLab 模板给 MR 写评论改用 glab mr note create。wayfinder 的 research 票总是阻塞一张讨论其发现的 grilling 票，Not yet specified 清空前地图不算完成；$implement 让 $code-review 审查本会话的全部提交；$code-review 去掉子 agent 报告 400 词上限；$teach 只引用本次会话打开过的 URL；$wizard 不再用空值覆盖读不懂的 .env 值。上一校对点 main@dc4eb4d 的 setup 改名条件、Decisions so far、mock drift 等内容保留。</span>
+            <span class="card-description">按项目场景查找 Skill；含工作流、命令示例与可复制提示词。基于 v1.3.2（main@a4351dd），共 39 个 skills。$implement 改为在改变行为之前调用 $tdd，不再写成「尽可能、在预先约定的 seam 上」；seam 由 $tdd 和你约定。$domain-modeling 在同一上下文里，泛称会指两样东西时用所属概念限定（Message Action，而不是 Action）。架构 HTML 报告的 Mermaid 不再用 securityLevel loose，回到默认 strict。grilling 第一轮之前不加前置步骤。上一校对点 main@6634aff 的删除 $setup-pre-commit、$chief-of-staff 改名 $ea 等内容保留。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
@@ -204,7 +204,7 @@
           <span>
             <span class="card-type">CheatSheet · Hermes Agent</span>
             <h3>Hermes Agent</h3>
-            <span class="card-description">安装、CLI、slash、记忆与 gateway；钉在 v1.0.8（经 v1.0.0「The Olympus Release」与 v1.0.1–v1.0.7）。1.0：Desktop 与 Webapp 默认新布局；Hermes Cloud 机器登录后自动出现；远程 agent 经许可可操作你的电脑；新安装登录时后台启动；频道热接入、重启等空闲；提示缓存自动保温；子 agent 可续跑且默认不限步；/mcp 统一管理 MCP；群聊跨机器；定时任务结果进 Inbox；setup 只问一个问题。升级须知：旧 X-Webhook-Signature 一律 401，改用 V2 + 时间戳；/reload mcp、/reload skills 新拼写，/heartbeat 并入 /loop。ByteRover / RetainDB 移到 Hermes Labs 插件（非移除）。v1.0.3：Windows Store 式应用从 v1.0.0–v1.0.2 更新失败时先结束 gateway。v1.0.4–v1.0.8 为 patch（完整说明留给 v1.1.0）：v1.0.4 起 Windows 桌面更新后自己重新打开；v1.0.5 新增 hermes machines；v1.0.6 修复 Hermes Cloud 手机推送断开；v1.0.8 可跨 agent 共享项目、定时任务错开启动、webhook 合并事件、shell hook 唤醒空闲会话。</span>
+            <span class="card-description">安装、CLI、slash、记忆与 gateway；钉在 v1.1.1（经 v1.1.0「The Marquee Release」）。1.1.0 完整记录了 v1.0.1–v1.0.8：可导演的视频生成（默认关）；Python 插件 SDK hermes_sdk（beta）；computer use 一次可规划多步；Voice Chat 可走多种实时语音；压缩摘要提前在后台准备；/goal 最多 250 轮。升级须知：skills.sh 与 ClawHub 不再作为 skill 来源；语言服务器默认关闭；终端命令默认看不到 Hermes / 插件 / MCP 密钥；hermes proxy 要带 token；dashboard 改走一次性链接；Docker 不再挂家目录；cloud transfer 默认追加，旧替换行为用 --replace。v1.1.1 修复 Hermes Mobile 连接 v1.1.0 gateway 的登录，更新 gateway 即可。</span>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
